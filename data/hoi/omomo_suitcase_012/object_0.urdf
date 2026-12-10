@@ -1,0 +1,337 @@
+<robot name="object">
+  <link name="object">
+    <inertial>
+      <origin xyz="0.0222519320489859 0.1861165249161196 -0.03515718831233553" rpy="0 0 0" />
+      <mass value="0.3" />
+      <inertia ixx="0.006565547395856569" iyy="0.004907623522638169" izz="0.00652547680467536" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/mesh_91d6775b482de5b7d5e7fa8006846a0e41073207d17843d24b439228545d692c.obj" />
+      </geometry>
+      <material name="object_color">
+        <color rgba="0.55 0.65 0.75 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_74fd67b6087a8ac152d1680b14a1809985a6335480b83ff89da65a5eac6f1fd6.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_f9e76065462ebfa67283e321f00714cf040f53a8f54a4cd5807d70446a33267d.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_9ca76ffabc6d0d6b3318492fc77889c1b623c52926afdf4106b7a6d726f47c8c.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_bccefcfb042a53c94ff4d6fc11cc36289b6464b1579c943f5f8cfb9b6ca9bffd.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_3c08ac59727103f2c95f2a3466933c6680b238abf344f56d4de8f139cc9a90ac.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_aaf7a6014e76cb977507323ffcf16239bf7504d26ce98cc415500b2e79d1659c.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_3bcb0eb3f1df26399a00228fdedc87e3810103227476e63fd524283955bfd20d.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_963c1bcc66ef962fc9f54e3c3ee11d4bc42b0c0b400c5e6dba52682dfbc9657b.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_bab13f76657dfdfea61477c98349a73c386d7ad8233eceeddb0c3307f4be19d9.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_4cb8bc416fe3c7aa252a806d3df3f673f561598f69dfd1e737ccb283e2b28eb4.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_52be529dd224e3cecc9f228148381057de9f226a26751860fc1a00ee348e605b.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_7c3202538e2cd66a321be8d63c11b6c0e930fdd4973796c4a5a3e302c055b1fb.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_64a04cd634b77126aa913740ceb31eb81bbe79ebe9eb183b4cc60432b28304f5.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_301b0e4e9ad23bf8dde07a08826c83e42af1da807c2090df3d8ce959993b0881.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_8ac0b9df099faf5fbd82cda2c12871db49a707d5d04a71af52206c4f1d736cf3.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_04b3192669616e811f95947555323a86f9f0ddc64e8d7e12c29ad31d6c7c4b76.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_dfce4e23849eb71a343b3dd832c98c553c702e2fd49dcbe452cdc4db9a50c4ce.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_89190745d63abe17c9958726eda3fe432be12be787d0cac400d2c04ee105a608.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_6fd0a67157d6e404901c708bc8364d433cbd7b5e5541e6a7fc00d14d2026e228.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_672ad1defb0b531ff1d02971513c29def3409a92f560913e33e52e48b5c70032.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_ca4a52b5af9c354c24666eb63d980f4155594343394ca5d53e4114f235c809b6.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_8c276def195f39106e3fa60b212077ac3938b59e18822444b81d7ba6b6a8f070.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_8c7f478e21eb928f2ec82b6b471550dbea246cb18771161c30902f850b460e9c.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_618d7c9f0d548002bc42b4fabad5a3b9944c74b226fe5c51fb57eed1557c754c.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_a31b04027ec6d02252897e56191717cec90610a8c82f860c9309ea1fe9ed1366.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_7b24d35acfd060a3a84aee2f643d846f291320f53db54906739853f08974ddb1.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_dcc56b431f351b69fcb703084cfdeaa790af93b54b107637d9ab7f1df0d93afe.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_9e7a47c856f3c603d08be98e105acd2a15af4170ad645be7d613401aa361d73d.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_4a43048381f075e85315ce6cc75259e4f47d05dc5082dc1054a01c597e48642a.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_065d7d6509730b5e9f69ac306bcce306284058a7e91786b90efbedb4c42d3c47.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_995fe9f94f85bd7c94b7cd5a3b4e1937ac1a1b34a23efd46b8d45d27851a8498.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_2a0ad7639bef113325f7c3e9980896a4802824bc3d09974758b6ec72ab5547bd.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_b7f566dd3253d10948f206e658cf9b477c6839dc404ddf145548d04fad292c61.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_9dc57f9d958da87288dd96bbe3f741f96c6d1604c9d648690df9cd7affb98760.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_eaa88ea944715e2c2804bc7deadfde76feb865d423c5821c867f74e538ef7fa3.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_50e87807dd4026d7d33c1a66482e8777e56a3bd1ac25058d53be884c2c861956.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_ade5c36db043fb420ec7a68ddf31d325d193fda8783e5c249f2b9a1a260875d6.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_17c0e7a8e9520c5fc036f25a5cc962cfd9e06ff80894a9f5260c91d69e90a241.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_0349036a57e98868d4afacc7c1fc46a6584cd2468888676990bcb0232336a4f9.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_d6ab676827b8c4bcf4638650133e03fb3bfd634f9c7f5f75a3ef7606e391c224.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_038f0b900e3573738747b6e7874b6bf5cc5314992a4cf187c31f99c1370821b4.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_dc22b9634a7769ea0cf89e6a65498366bd4f37687f0c24e401c431a4e7e42c3d.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_84320cd5b77f47af5ac0d2fcd203c6f9c4bf97c0f5739c767c89ee93c747996d.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_f9c57ca22bd9e20bec1adba1bda03a700b4fa60d00dd6f9e96fa2094f101612b.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_23b863d41e02ce324e285f0dca773cc5846b2c66f57e5028863989e50bce4852.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_fc8a30b1a15c0c9992b37f12daf27ea0c86e3b1d9d0d0c01af1f676245f7aa37.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_8cb2450c3771e7c6952fd614d9d29ce80c6e86d04025390ed1184434c9c65f84.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_dae3186ff4378825cf94b6300e18afd97c776b34001033ab6cfda8a3f1585173.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_8b013df29ad102eeb51feec5b1b94776f07b6b4f8ab2e7dc653f374fd4659ce3.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_97ca0dba0b5e35e5a72140427133472764753300ece1ccb4be22ff35099d6084.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_19eb340d2f930a7572ad8a7013487750353417073294949a7871d870675c2244.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_4ef999a6afc9fe102777a607feb1f3ffb1a93ab9588eceaa7657d64ca2be0dc0.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_515fe348a55dc0db6c6ebd36fde2fc56145e610350987503a878985b42fc7890.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_da7d07fa935491c9415a3e7dd44da472bf993da89e2f83e4b641c71b17881251.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_1d1f207d36f517298bc6184d3b852da01b520da261480fd03f3040cfd7be6d78.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_e0a434435c44427a7703df6b49a4834ab223042b55299000f508aace929f9390.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_aaa538613b48679550cf7bb6c363dbb02988c70e0ae801a62fc1e42da387100b.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_8359ae76d484e911b0ffaf3d349ad15a762f24179a2ff352acdf33823445f918.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_30060d4afb0cec2bbbafa6b3d788fc8f701c2e4c7943215c7367c27eeb18059d.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_b7eb522e0b6d056db92d2d9414566eb10441e6f6b0f3ba88ff3f6dfa59cdff79.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_09ff999f00f3b52ff9ab21b9162f2468d3a6528399b3b3b482a9407549ca6797.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_fc06e89b2a5903c5e59422163b4ec017e7564d5ccf293cff5acdb7c674f5433a.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_ba5f92ced22ccf68a5ec122f276b0076ff856f73adcfb7171651203a98ce4d84.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_9998b423e9a8c1ed38c06995db7aed8c695411fe3beb5ff0ea9392d7fff96533.obj" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

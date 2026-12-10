@@ -1,0 +1,337 @@
+<robot name="vase_a2b5f8a797aa">
+  <link name="object">
+    <inertial>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
+      <mass value="1.0950000286102295" />
+      <inertia ixx="0.0064381678191468535" iyy="0.004389832607702823" izz="0.0064492065637102745" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/3a30436bb78303130aca75d1a1a2e1cf2cafbfc179dbb4a4921287234c447f28.obj" />
+      </geometry>
+      <material name="object_color">
+        <color rgba="0.55 0.65 0.75 1" />
+      </material>
+    </visual>
+    <collision name="proxy_000">
+      <geometry>
+        <mesh filename="meshes/4308042dc4d3bc776d5c1654ab691c175f6e0d6370327babb100797643cf6ded.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_001">
+      <geometry>
+        <mesh filename="meshes/ccf7a285a54058d818b0902a644f26a24130200801fa15f7f1b6b8ce7501a78c.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_002">
+      <geometry>
+        <mesh filename="meshes/23e53f8ff0b60a32204ecdf644189eb7c2139b8794b617b24374ce2bd4c142a1.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_003">
+      <geometry>
+        <mesh filename="meshes/284980b4e94ed3f8a406076c616ea52688ee9b3eaa866fa8c9abf6b60ec4fc8e.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_004">
+      <geometry>
+        <mesh filename="meshes/4a9403483a2dec25cd56ab19a900e8ea0ad270740273d1365bb845410f802aad.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_005">
+      <geometry>
+        <mesh filename="meshes/6010a3e3180acb684f5c2eb70b2d95b188c16a5004d123a6c6776462f4023ed6.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_006">
+      <geometry>
+        <mesh filename="meshes/c8330e1a3c95ab44bd318438cae1254a77909aa88219b5cbc7ef7968e870311e.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_007">
+      <geometry>
+        <mesh filename="meshes/d88bafbdc7897a721b7fa32fae5f32e97bc0459d046a5f0d9e8dba48cbe3b14c.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_008">
+      <geometry>
+        <mesh filename="meshes/e3bce4124f53b9c7a74875ccc48104b6bee2f22c87a9b1fefa3288a330283977.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_009">
+      <geometry>
+        <mesh filename="meshes/01da1596bb065d38ce487d497977257fac2ad6c103f675bd30005d32daa0c6ac.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_010">
+      <geometry>
+        <mesh filename="meshes/f89532b5eb7dafb8603c327abe56da429ff381801a86b92eb1b31ae81ab5fd77.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_011">
+      <geometry>
+        <mesh filename="meshes/a9e95b1dabdac7fa344039e00190802e8ffe6d30f244cd1fdec2471ad2ef84f2.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_012">
+      <geometry>
+        <mesh filename="meshes/e98f1d5d9d16b49b17b6ad584b766cb2718719dce567363631376ed9a69d954c.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_013">
+      <geometry>
+        <mesh filename="meshes/5cd9b649dca1ced8c580804e5d3e58e4d35c95f91650fadd1c03c05a049d78a0.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_014">
+      <geometry>
+        <mesh filename="meshes/97c73edc27f2a8d4836b84d87642866078c4e9679b73758c547c7368c0eabdf4.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_015">
+      <geometry>
+        <mesh filename="meshes/e25b9a02fc1a59201c457a727e83cb747049962901e54bce4393ae8c5c599b1d.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_016">
+      <geometry>
+        <mesh filename="meshes/d1506d1d9ccfd27ab73d132b940a39619586657cd17b9964c20e8042c0eb9dcf.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_017">
+      <geometry>
+        <mesh filename="meshes/b1cc645d8a50eece7460f976446103b6e7da18f21f9726b72363c1d490b8f03c.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_018">
+      <geometry>
+        <mesh filename="meshes/45537e2e156aa966f1bc17df51ca72761e9472511ba9c217746629587bfe2c81.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_019">
+      <geometry>
+        <mesh filename="meshes/d2c779ef161fab802c51a0bccf71acbf5f7afdac0fbdbd394a2f11eaec47aebf.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_020">
+      <geometry>
+        <mesh filename="meshes/080cbbd4936bc05e1acd30eb933b08f83760627352038aed3aa7eceb66a6027e.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_021">
+      <geometry>
+        <mesh filename="meshes/770477c101b47f117d227718cda379f7b803189e854a187cc3ff09cc0c5f8993.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_022">
+      <geometry>
+        <mesh filename="meshes/d4706b2a95f47fea85876c8ddc5b5f497d979d15a97a968ae507cd1520f582d7.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_023">
+      <geometry>
+        <mesh filename="meshes/c798da8e564171eb37b4afc4af970a2084e65aaaa1d0e4e5c37938ea4d9772e6.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_024">
+      <geometry>
+        <mesh filename="meshes/91117ee69d8de70af06864728d9027eed9b04725fae2d6ea6db15df19a41ed5a.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_025">
+      <geometry>
+        <mesh filename="meshes/0c93fd82c898e9598bed9b32e1bd14819e043c5b37905e1bf7a1a9b79f39a93a.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_026">
+      <geometry>
+        <mesh filename="meshes/e373e11bd65757d69079c1fea6acd9a76e80c24c80a291bd844e73048b921e18.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_027">
+      <geometry>
+        <mesh filename="meshes/4e7c26969d3de238b97004d505c595c0c3b7ea2c1b93804db8969c9988fe226d.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_028">
+      <geometry>
+        <mesh filename="meshes/347307fa68dd8407907a7931a6ecad5a494cf39a1371c71cbd5fd3c609f1dd8e.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_029">
+      <geometry>
+        <mesh filename="meshes/3fe3048a4c642b0397a8b98b9a462aee9b089b6f78ce8e3daaa861fe99db1b29.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_030">
+      <geometry>
+        <mesh filename="meshes/4c33da8d8cec1824e5e95232ac41637d6ae538032eaea78acee686f45c322a51.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_031">
+      <geometry>
+        <mesh filename="meshes/c6297997c3328cdbd67d768f53b848081a2006f531ca9950b6328426c967c7ff.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_032">
+      <geometry>
+        <mesh filename="meshes/acec4d02ee94d25d2f6e95c148cc926ad7697e6286be0ac938d1c12d86b523c4.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_033">
+      <geometry>
+        <mesh filename="meshes/6eb27c34ab46e1027d6997d4c9b6ec2a41b2fbb3ee0944caed841cd350a40bf8.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_034">
+      <geometry>
+        <mesh filename="meshes/c6320645b53caf3eeadfe06bebf2b082c0f13287dcd3a89ef0031aa361732a6f.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_035">
+      <geometry>
+        <mesh filename="meshes/6d2e66f954ce06e9bef04a3df2dae931945f0299dac49ee4ef4d3b1158e13bf0.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_036">
+      <geometry>
+        <mesh filename="meshes/7dfa3aa47c3b19d9971f63fe538d8ba2693079dedc28911f18618c95754f31ee.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_037">
+      <geometry>
+        <mesh filename="meshes/8a2eb12afe7df901039d54c7472809936a9dd9897e47cedbe7da951104cea144.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_038">
+      <geometry>
+        <mesh filename="meshes/0537ecbbef4d8c4fa1a0a852f290efc40666d481e074e3559cc785f07bdb5322.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_039">
+      <geometry>
+        <mesh filename="meshes/7a6ac99ec35e27d6441d30f62ea64181ebaf0a3d8206ccae856b35c6b714d091.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_040">
+      <geometry>
+        <mesh filename="meshes/07af2154e7395e7a075f51ab22f3fb19d7ea870f077cbc262fb690d1b2bd595e.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_041">
+      <geometry>
+        <mesh filename="meshes/01eec626d3de6ea4841fbe24d84a01886ac44951bc7928bdc70dcb740c570e5d.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_042">
+      <geometry>
+        <mesh filename="meshes/d20c87d0a0faa9abdae7e67a4c5188fd4256667fc1ca6f1392b3d2324842e08d.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_043">
+      <geometry>
+        <mesh filename="meshes/de93fe392088948bb4f310ed13a7b70568776daa1e5bca3e19c0fa6f364b317a.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_044">
+      <geometry>
+        <mesh filename="meshes/e67b7b96920207fb4b3032b2b2c6412f840be4aa41003176c23d734d1552f7b5.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_045">
+      <geometry>
+        <mesh filename="meshes/771e27da32a856ecc2f1a41ddfceb18a1084b440a227daa1f504a06804bd6c07.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_046">
+      <geometry>
+        <mesh filename="meshes/cfe08c5bbe1b2fcd92eedc202cfd3f376e46ccc4b2966a11c5f632472edd33d8.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_047">
+      <geometry>
+        <mesh filename="meshes/f02fe33a9f9af60c02603976c7ec2cd196539a98bdb6b5f8a028dc8a13299090.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_048">
+      <geometry>
+        <mesh filename="meshes/45e81d9d09609b77a8213b116e2a6b56ada2f9a35250f30a2b06da7f1d43e6ad.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_049">
+      <geometry>
+        <mesh filename="meshes/1a6b481617e0d30cec09be168475d153c5881fe5ef02f05d9a4fb8d16c1ed150.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_050">
+      <geometry>
+        <mesh filename="meshes/02a211a9596caa00b63f58ba5acf791f7aa820061f352320a79ef3831e1cee40.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_051">
+      <geometry>
+        <mesh filename="meshes/c4c8719957043e44fd6e692045172992db711b2c4ec94b23c0e726b9bf5725e8.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_052">
+      <geometry>
+        <mesh filename="meshes/3c3c2d60ac00e45ea63540134886f6ab4a7f51ab148a1b4fe5821f6038cb6d7b.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_053">
+      <geometry>
+        <mesh filename="meshes/b597216e51cd8be996247bb74db67be874eee76eb1eeab88c8a7409cc546399c.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_054">
+      <geometry>
+        <mesh filename="meshes/06223e35e4da06bfdf478fce5f62c5049262236e94eb0987b41c15c78b267cce.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_055">
+      <geometry>
+        <mesh filename="meshes/6e8476bae5db8ecf39bd771ccf54e580e0ea7870fbf3c0341b92e0911f16c907.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_056">
+      <geometry>
+        <mesh filename="meshes/cf5f7bde3af2f7b5f2a5f1cd807df5a088a8128efcd1a0fa96260403fd2dfa72.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_057">
+      <geometry>
+        <mesh filename="meshes/f971c171a49a69a0fe8e22f4a5ba81410d5a1e70f05580434f4b95246838e2cd.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_058">
+      <geometry>
+        <mesh filename="meshes/44b2bfd01209fa4c0bd99298f81b7de1b6dc67353051e9e948ebcbe5cb472b49.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_059">
+      <geometry>
+        <mesh filename="meshes/85da2388f5b75c24f99958972df49e1e19a4cd5d64fc04e458365885f5992423.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_060">
+      <geometry>
+        <mesh filename="meshes/fbf44dd823d8c1d22f0f56b1d72d20469ff8192505d037d1038fbc943fdcdc46.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_061">
+      <geometry>
+        <mesh filename="meshes/345b1bbe63f76af7688cf4bd91423783f941231c3c4cd3a16b7a5c8e4b0c5ba7.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_062">
+      <geometry>
+        <mesh filename="meshes/b841bb00c384e262a360609d075335ae7a2fd5e40b52c8381b6b8b0816859920.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_063">
+      <geometry>
+        <mesh filename="meshes/ad494d2cc1506ed6cd6701383422fc5d467b30b34624bbc794e0237786994ff5.obj" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

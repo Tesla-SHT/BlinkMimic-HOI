@@ -1,0 +1,20 @@
+{
+  "contact_target_link_names_left": [
+    "L_thumb_proximal_base",
+    "L_thumb_intermediate",
+    "L_index_intermediate",
+    "L_middle_intermediate",
+    "L_ring_intermediate",
+    "L_pinky_intermediate"
+  ],
+  "contact_target_link_names_right": [
+    "R_thumb_proximal_base",
+    "R_thumb_intermediate",
+    "R_index_intermediate",
+    "R_middle_intermediate",
+    "R_ring_intermediate",
+    "R_pinky_intermediate"
+  ],
+  "source_motion_sha256": "7b7fb18fb7a5fe461423adae916d16c5640749efd3f16ac175eac136599cdf29",
+  "motion_sha256": "34714ace3bca4c4e6b44fb6ef813864fc53f8169183320309bc2ce487cdae5b7"
+}

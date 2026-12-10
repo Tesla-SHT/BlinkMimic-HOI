@@ -1,0 +1,72 @@
+<robot name="shelf_fd30dcba2f12">
+  <link name="object">
+    <inertial>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
+      <mass value="10.399999618530273" />
+      <inertia ixx="2.3596588687815583" iyy="0.5208121862300554" izz="2.6736823852632443" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/64b8030fa5c923c2a6b51e6f1377a7e8b4663813804c19ed11f4e5b8f4968f0f.obj" />
+      </geometry>
+      <material name="object_color">
+        <color rgba="0.55 0.65 0.75 1" />
+      </material>
+    </visual>
+    <collision name="proxy_000">
+      <geometry>
+        <mesh filename="meshes/ad4b8eaf2b3cc73b36064f65474c2af0cf22df1bab8f57440cd6db7d96c5cd9f.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_001">
+      <geometry>
+        <mesh filename="meshes/768f9b3e8e733cb1b6c5412e0444d9323d899705b7af79d37a3a1d21ffe2031d.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_002">
+      <geometry>
+        <mesh filename="meshes/2d4826a2f6117f96e42c73004908353afbd40dc489604fe14b5c4ebbe2b78913.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_003">
+      <geometry>
+        <mesh filename="meshes/6ac3c1155108fb9e86c0025e39f4ed131764f6bc0b7187db9cd3c6c6baeba3d3.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_004">
+      <geometry>
+        <mesh filename="meshes/51cb9c16ae7ef15d7d463a71c2525f95170a857346b2cc007990afe33ce37f6b.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_005">
+      <geometry>
+        <mesh filename="meshes/abfc84a5983048e863d673e87e6d56a1e72bc08a4e630d8cd17c67f695aad0b3.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_006">
+      <geometry>
+        <mesh filename="meshes/6c2186a5711411759b978fca378a66d496f516f7a5aba50786c0e40801469959.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_007">
+      <geometry>
+        <mesh filename="meshes/5a51021097c645020d9d377ed06af510e495ff70e9361c06ab3f93ce7c166f30.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_008">
+      <geometry>
+        <mesh filename="meshes/cd70264bcfd1f90cb95dc188232134aaa1620ef23f8b475597cdd71503fb846e.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_009">
+      <geometry>
+        <mesh filename="meshes/177a5dda07b799311768aa5945615738118c715a098231d016790bcdf5e9e3c1.obj" />
+      </geometry>
+    </collision>
+    <collision name="proxy_010">
+      <geometry>
+        <mesh filename="meshes/bf70f5d5dc488e60270aa5f7cb6061c82f5cbdfa623688a102dfbbc098090656.obj" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

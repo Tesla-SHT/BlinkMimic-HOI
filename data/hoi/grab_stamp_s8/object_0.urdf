@@ -1,0 +1,47 @@
+<robot name="stamp_b096ba2e1233">
+  <link name="object">
+    <inertial>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
+      <mass value="0.30000001192092896" />
+      <inertia ixx="0.00024600012305999537" iyy="0.0003906025156684026" izz="0.00035539764216096955" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/mesh_fb8a797b2f05a9b054c11b71064e098892acdce02c108f6a1db7ef68a80e2a4a.obj" />
+      </geometry>
+      <material name="object_color">
+        <color rgba="0.55 0.65 0.75 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_8487162b420ab642a9cd8458426900e5ba00809df81d0238d89e8816d9ef8ed5.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_31efe2685f9e4f5b82741d943d937dc3dc9c608202e55bfed360d6549d03efc7.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_70b45ce591e4933313111ba9a3ec9ca2a28385bd6561a94caac243d35cef7997.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_ca3c7bd98977d379221742b1fc1e16a816df9a711d9a77095aafee309f290a4d.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_3260da05cce82fdbd2300e8527338d2841bbc0fb74876d2199b4ded16ada0123.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_bab304acdfbd5d62366a156247210e9c05208ee0a6b90971d7f9a95a0d43a6e5.obj" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

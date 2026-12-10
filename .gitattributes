@@ -1,0 +1,7 @@
+*.STL binary
+*.obj binary
+*.npz binary
+*.onnx binary
+*.pdf binary
+*.mp4 binary
+*.gif binary

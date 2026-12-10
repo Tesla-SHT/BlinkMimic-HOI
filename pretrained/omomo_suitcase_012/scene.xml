@@ -1,0 +1,629 @@
+<mujoco model="policy_replay">
+  <compiler angle="radian" autolimits="true" fusestatic="false" meshdir="meshes" />
+  <option timestep="0.005" integrator="implicitfast" gravity="0 0 -9.81" iterations="10" cone="pyramidal" ls_iterations="20" tolerance="1e-8" ccd_iterations="35" />
+  <visual>
+    <global offwidth="1280" offheight="720" />
+  </visual>
+  <default>
+    <geom friction="1 0.005 0.0001" condim="3" />
+  </default>
+  <asset>
+    <mesh name="robot_0b6273d4e312_mesh_5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31" content_type="model/stl" file="0b6273d4e312_mesh_5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31.STL" />
+    <mesh name="robot_3cb27006aad2_mesh_5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420" content_type="model/stl" file="3cb27006aad2_mesh_5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420.STL" />
+    <mesh name="robot_1788a500b15b_mesh_4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4" content_type="model/stl" file="1788a500b15b_mesh_4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4.STL" />
+    <mesh name="robot_f07c3895e107_mesh_91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf" content_type="model/stl" file="f07c3895e107_mesh_91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf.STL" />
+    <mesh name="robot_7740f9a523ab_mesh_a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b" content_type="model/stl" file="7740f9a523ab_mesh_a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b.STL" />
+    <mesh name="robot_1a66817d60b6_mesh_8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477" content_type="model/stl" file="1a66817d60b6_mesh_8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477.STL" />
+    <mesh name="robot_725fd177f469_mesh_d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d" content_type="model/stl" file="725fd177f469_mesh_d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d.STL" />
+    <mesh name="robot_7446322486b8_mesh_c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f" content_type="model/stl" file="7446322486b8_mesh_c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f.STL" />
+    <mesh name="robot_cc564e5a8480_mesh_e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6" content_type="model/stl" file="cc564e5a8480_mesh_e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6.STL" />
+    <mesh name="robot_b08e55308f32_mesh_4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6" content_type="model/stl" file="b08e55308f32_mesh_4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6.STL" />
+    <mesh name="robot_d6e30f418b8a_mesh_e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668" content_type="model/stl" file="d6e30f418b8a_mesh_e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668.STL" />
+    <mesh name="robot_655ce4402601_mesh_63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8" content_type="model/stl" file="655ce4402601_mesh_63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8.STL" />
+    <mesh name="robot_bc6de1280789_mesh_15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9" content_type="model/stl" file="bc6de1280789_mesh_15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9.STL" />
+    <mesh name="robot_c6f860f170a7_mesh_4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5" content_type="model/stl" file="c6f860f170a7_mesh_4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5.STL" />
+    <mesh name="robot_86aef86b83bd_mesh_ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c" content_type="model/stl" file="86aef86b83bd_mesh_ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c.STL" />
+    <mesh name="robot_503353cd709b_mesh_b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97" content_type="model/stl" file="503353cd709b_mesh_b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97.STL" />
+    <mesh name="robot_630ca00a0532_mesh_11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723" content_type="model/stl" file="630ca00a0532_mesh_11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723.STL" />
+    <mesh name="robot_4b69ec9b85fe_mesh_8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b" content_type="model/stl" file="4b69ec9b85fe_mesh_8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b.STL" />
+    <mesh name="robot_ce4868c1fa4c_mesh_005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411" content_type="model/stl" file="ce4868c1fa4c_mesh_005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411.STL" />
+    <mesh name="robot_427a95c42497_mesh_f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52" content_type="model/stl" file="427a95c42497_mesh_f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52.STL" />
+    <mesh name="robot_cfc55e5d2e8d_mesh_fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88" content_type="model/stl" file="cfc55e5d2e8d_mesh_fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88.STL" />
+    <mesh name="robot_6f2ed956d406_mesh_1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e" content_type="model/stl" file="6f2ed956d406_mesh_1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e.STL" />
+    <mesh name="robot_832659d9e238_mesh_fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3" content_type="model/stl" file="832659d9e238_mesh_fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3.STL" />
+    <mesh name="robot_cca2fdb2cf58_mesh_edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c" content_type="model/stl" file="cca2fdb2cf58_mesh_edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c.STL" />
+    <mesh name="robot_5011a86de686_mesh_b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9" content_type="model/stl" file="5011a86de686_mesh_b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9.STL" />
+    <mesh name="robot_20bb7f2f0a5a_mesh_83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b" content_type="model/stl" file="20bb7f2f0a5a_mesh_83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b.STL" />
+    <mesh name="robot_64724390ccd5_mesh_33ab4e97801bd5421903a78f5977a44e477ae8653eaf32358d35633e465411e0" content_type="model/stl" file="64724390ccd5_mesh_33ab4e97801bd5421903a78f5977a44e477ae8653eaf32358d35633e465411e0.STL" />
+    <mesh name="robot_2c04c54678c4_mesh_d87cb704d80de840555d0a393117d32f9bd5e91425e0458363e0a799aa4e5339" content_type="model/stl" file="2c04c54678c4_mesh_d87cb704d80de840555d0a393117d32f9bd5e91425e0458363e0a799aa4e5339.STL" />
+    <mesh name="robot_65df8f6fb091_mesh_9f35b78a9cab1007ac8b73023a5862ed055d33951b5742f9a783997d38e99551" content_type="model/stl" file="65df8f6fb091_mesh_9f35b78a9cab1007ac8b73023a5862ed055d33951b5742f9a783997d38e99551.STL" />
+    <mesh name="robot_ee554f2de102_mesh_7e93b55f2ae73fe0f62cd27e81d8a4620211068cb1c9b25e6414e802a37541ee" content_type="model/stl" file="ee554f2de102_mesh_7e93b55f2ae73fe0f62cd27e81d8a4620211068cb1c9b25e6414e802a37541ee.STL" />
+    <mesh name="robot_460af915d079_mesh_b677bcdcddcd90ff4b005f83daa9e50eb4003d5e67ea4eeefbf857718716c164" content_type="model/stl" file="460af915d079_mesh_b677bcdcddcd90ff4b005f83daa9e50eb4003d5e67ea4eeefbf857718716c164.STL" />
+    <mesh name="robot_19fa93d6e7ce_mesh_8c601e7aa8e1c91310a75190dfb6b95a8dc981b707e5f104f9ca9ecbea118b34" content_type="model/stl" file="19fa93d6e7ce_mesh_8c601e7aa8e1c91310a75190dfb6b95a8dc981b707e5f104f9ca9ecbea118b34.STL" />
+    <mesh name="robot_b59bd0d35a41_mesh_7d8508c65db44e2349f37e8ab4c057d204a40093d4733897ae5b51075b00f5e9" content_type="model/stl" file="b59bd0d35a41_mesh_7d8508c65db44e2349f37e8ab4c057d204a40093d4733897ae5b51075b00f5e9.STL" />
+    <mesh name="robot_0785cbffcdf8_mesh_ca2a68fed635eca290b234fbdc649779036ba5bac753addcb7ce6a086ad95949" content_type="model/stl" file="0785cbffcdf8_mesh_ca2a68fed635eca290b234fbdc649779036ba5bac753addcb7ce6a086ad95949.STL" />
+    <mesh name="robot_e8aabb290271_mesh_9425aea7ebbf6d1dfb2eb0714fb44dfaea6b6a81c71d6e96c8d3950f636dfa62" content_type="model/stl" file="e8aabb290271_mesh_9425aea7ebbf6d1dfb2eb0714fb44dfaea6b6a81c71d6e96c8d3950f636dfa62.STL" />
+    <mesh name="robot_b95362d7534b_mesh_cbb256a70c17e21c995df66807f0755dc136d0312df245112d6d4bfcd29c43a4" content_type="model/stl" file="b95362d7534b_mesh_cbb256a70c17e21c995df66807f0755dc136d0312df245112d6d4bfcd29c43a4.STL" />
+    <mesh name="robot_d38ac3cc5821_mesh_e9145af7a515bce4c1c06d16b5be8900ec3f8375fc8e34d371315ce76f600877" content_type="model/stl" file="d38ac3cc5821_mesh_e9145af7a515bce4c1c06d16b5be8900ec3f8375fc8e34d371315ce76f600877.STL" />
+    <mesh name="robot_aa55d469c1dd_mesh_180ab4ac01dab60407d0b33819883eb0ec869e4d4f349f786972135c7114fc0d" content_type="model/stl" file="aa55d469c1dd_mesh_180ab4ac01dab60407d0b33819883eb0ec869e4d4f349f786972135c7114fc0d.STL" />
+    <mesh name="robot_038f6db294b8_mesh_5e64ea976ecf08c46e8cb80a5dd56ee3e8c5f36a0573ab3c69160d9337f941e1" content_type="model/stl" file="038f6db294b8_mesh_5e64ea976ecf08c46e8cb80a5dd56ee3e8c5f36a0573ab3c69160d9337f941e1.STL" />
+    <mesh name="robot_c1ae0aaad569_mesh_24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02" content_type="model/stl" file="c1ae0aaad569_mesh_24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02.STL" />
+    <mesh name="robot_e17f7538b395_mesh_962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81" content_type="model/stl" file="e17f7538b395_mesh_962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81.STL" />
+    <mesh name="robot_5880edfc1a60_mesh_a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5" content_type="model/stl" file="5880edfc1a60_mesh_a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5.STL" />
+    <mesh name="robot_632a6cc12ab4_mesh_1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab" content_type="model/stl" file="632a6cc12ab4_mesh_1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab.STL" />
+    <mesh name="robot_98b4b839843b_mesh_a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f" content_type="model/stl" file="98b4b839843b_mesh_a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f.STL" />
+    <mesh name="robot_01b8d29e7521_mesh_d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477" content_type="model/stl" file="01b8d29e7521_mesh_d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477.STL" />
+    <mesh name="robot_d42fdc2a16d4_mesh_bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6" content_type="model/stl" file="d42fdc2a16d4_mesh_bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6.STL" />
+    <mesh name="robot_918bfc5970f5_mesh_b4d84504242a99fa915c4ed5195ce4724c67cb94d9217cd4c254cfb5937ecf5c" content_type="model/stl" file="918bfc5970f5_mesh_b4d84504242a99fa915c4ed5195ce4724c67cb94d9217cd4c254cfb5937ecf5c.STL" />
+    <mesh name="robot_aa0af438ebc8_mesh_b49b6463f801f0402bac9c65bb989c4097f6d2c1fa1597ba560aedd640561778" content_type="model/stl" file="aa0af438ebc8_mesh_b49b6463f801f0402bac9c65bb989c4097f6d2c1fa1597ba560aedd640561778.STL" />
+    <mesh name="robot_ef1332df8e4f_mesh_347212bdb22d80fb364dd889de934d6fbb935e38d1f24c682caed84f7b6ea8cb" content_type="model/stl" file="ef1332df8e4f_mesh_347212bdb22d80fb364dd889de934d6fbb935e38d1f24c682caed84f7b6ea8cb.STL" />
+    <mesh name="robot_e7a4655466b2_mesh_c157dfe5b666efb1c3d51342e56f5caad2fc350930ac21ee1e02d956c1034ca3" content_type="model/stl" file="e7a4655466b2_mesh_c157dfe5b666efb1c3d51342e56f5caad2fc350930ac21ee1e02d956c1034ca3.STL" />
+    <mesh name="robot_5a7882f78d94_mesh_564aa8c3d2ff0e51b75736a8b01b4c309c7098582a424ea1391ccb75125519d8" content_type="model/stl" file="5a7882f78d94_mesh_564aa8c3d2ff0e51b75736a8b01b4c309c7098582a424ea1391ccb75125519d8.STL" />
+    <mesh name="robot_463b2faa353d_mesh_09c120f7fb7761aa97d89240cd8cb8e30c40ee60093cbb8b1c2e13a68a8e3845" content_type="model/stl" file="463b2faa353d_mesh_09c120f7fb7761aa97d89240cd8cb8e30c40ee60093cbb8b1c2e13a68a8e3845.STL" />
+    <mesh name="robot_76cb97257562_mesh_6942ada1189cdf442124c6b8935f3e3a3ae310092a3a1414fdeb0bd6d23578bb" content_type="model/stl" file="76cb97257562_mesh_6942ada1189cdf442124c6b8935f3e3a3ae310092a3a1414fdeb0bd6d23578bb.STL" />
+    <mesh name="robot_ec4c727c0f42_mesh_36fc62c609800ce6d4521ae6f3c4c9b8a732be28654f32f04893696c17e6930c" content_type="model/stl" file="ec4c727c0f42_mesh_36fc62c609800ce6d4521ae6f3c4c9b8a732be28654f32f04893696c17e6930c.STL" />
+    <mesh name="robot_23292444f3d1_mesh_9711fac7df0c09a372e1529f74b9d506d37abf3ebc3241d976ad45e5ee7e2d69" content_type="model/stl" file="23292444f3d1_mesh_9711fac7df0c09a372e1529f74b9d506d37abf3ebc3241d976ad45e5ee7e2d69.STL" />
+    <mesh name="robot_0d5db68eaee4_mesh_46619bd6a887615d7dfe850d39a6f5d8f8c5ecfa9429c567338f3a659a5d4d75" content_type="model/stl" file="0d5db68eaee4_mesh_46619bd6a887615d7dfe850d39a6f5d8f8c5ecfa9429c567338f3a659a5d4d75.STL" />
+    <mesh name="robot_4e46fc6e2689_mesh_a517debff6b924c22ae0f87dbb6aac199a1f130c7fef353a7d659e365f30b1f4" content_type="model/stl" file="4e46fc6e2689_mesh_a517debff6b924c22ae0f87dbb6aac199a1f130c7fef353a7d659e365f30b1f4.STL" />
+    <mesh name="robot_84b9e2882431_mesh_ed0a29d2376e8874f724bc2c20384eeec93d8268e59bb8c45628335f7ab6742e" content_type="model/stl" file="84b9e2882431_mesh_ed0a29d2376e8874f724bc2c20384eeec93d8268e59bb8c45628335f7ab6742e.STL" />
+    <mesh name="robot_90efddf9ccea_mesh_1aa3fb46f689251ee38f5262b71364c680f70d1ad1dd9c6f1cae8c098b0e8422" content_type="model/stl" file="90efddf9ccea_mesh_1aa3fb46f689251ee38f5262b71364c680f70d1ad1dd9c6f1cae8c098b0e8422.STL" />
+    <mesh name="object0_d9af51163001_mesh_91d6775b482de5b7d5e7fa8006846a0e41073207d17843d24b439228545d692c" content_type="model/obj" file="d9af51163001_mesh_91d6775b482de5b7d5e7fa8006846a0e41073207d17843d24b439228545d692c.obj" />
+    <mesh name="object0_4289055a23a3_mesh_74fd67b6087a8ac152d1680b14a1809985a6335480b83ff89da65a5eac6f1fd6" content_type="model/obj" file="4289055a23a3_mesh_74fd67b6087a8ac152d1680b14a1809985a6335480b83ff89da65a5eac6f1fd6.obj" />
+    <mesh name="object0_06fe400168b0_mesh_f9e76065462ebfa67283e321f00714cf040f53a8f54a4cd5807d70446a33267d" content_type="model/obj" file="06fe400168b0_mesh_f9e76065462ebfa67283e321f00714cf040f53a8f54a4cd5807d70446a33267d.obj" />
+    <mesh name="object0_3b43771c3f83_mesh_9ca76ffabc6d0d6b3318492fc77889c1b623c52926afdf4106b7a6d726f47c8c" content_type="model/obj" file="3b43771c3f83_mesh_9ca76ffabc6d0d6b3318492fc77889c1b623c52926afdf4106b7a6d726f47c8c.obj" />
+    <mesh name="object0_824fe42d45e0_mesh_bccefcfb042a53c94ff4d6fc11cc36289b6464b1579c943f5f8cfb9b6ca9bffd" content_type="model/obj" file="824fe42d45e0_mesh_bccefcfb042a53c94ff4d6fc11cc36289b6464b1579c943f5f8cfb9b6ca9bffd.obj" />
+    <mesh name="object0_1c203d05931e_mesh_3c08ac59727103f2c95f2a3466933c6680b238abf344f56d4de8f139cc9a90ac" content_type="model/obj" file="1c203d05931e_mesh_3c08ac59727103f2c95f2a3466933c6680b238abf344f56d4de8f139cc9a90ac.obj" />
+    <mesh name="object0_563ae5e3a78d_mesh_aaf7a6014e76cb977507323ffcf16239bf7504d26ce98cc415500b2e79d1659c" content_type="model/obj" file="563ae5e3a78d_mesh_aaf7a6014e76cb977507323ffcf16239bf7504d26ce98cc415500b2e79d1659c.obj" />
+    <mesh name="object0_17d469908e75_mesh_3bcb0eb3f1df26399a00228fdedc87e3810103227476e63fd524283955bfd20d" content_type="model/obj" file="17d469908e75_mesh_3bcb0eb3f1df26399a00228fdedc87e3810103227476e63fd524283955bfd20d.obj" />
+    <mesh name="object0_32e7556f0952_mesh_963c1bcc66ef962fc9f54e3c3ee11d4bc42b0c0b400c5e6dba52682dfbc9657b" content_type="model/obj" file="32e7556f0952_mesh_963c1bcc66ef962fc9f54e3c3ee11d4bc42b0c0b400c5e6dba52682dfbc9657b.obj" />
+    <mesh name="object0_54b5cae109cd_mesh_bab13f76657dfdfea61477c98349a73c386d7ad8233eceeddb0c3307f4be19d9" content_type="model/obj" file="54b5cae109cd_mesh_bab13f76657dfdfea61477c98349a73c386d7ad8233eceeddb0c3307f4be19d9.obj" />
+    <mesh name="object0_d7ac9514692e_mesh_4cb8bc416fe3c7aa252a806d3df3f673f561598f69dfd1e737ccb283e2b28eb4" content_type="model/obj" file="d7ac9514692e_mesh_4cb8bc416fe3c7aa252a806d3df3f673f561598f69dfd1e737ccb283e2b28eb4.obj" />
+    <mesh name="object0_0758b32b07ad_mesh_52be529dd224e3cecc9f228148381057de9f226a26751860fc1a00ee348e605b" content_type="model/obj" file="0758b32b07ad_mesh_52be529dd224e3cecc9f228148381057de9f226a26751860fc1a00ee348e605b.obj" />
+    <mesh name="object0_4d299c9d50dd_mesh_7c3202538e2cd66a321be8d63c11b6c0e930fdd4973796c4a5a3e302c055b1fb" content_type="model/obj" file="4d299c9d50dd_mesh_7c3202538e2cd66a321be8d63c11b6c0e930fdd4973796c4a5a3e302c055b1fb.obj" />
+    <mesh name="object0_639d03c006b1_mesh_64a04cd634b77126aa913740ceb31eb81bbe79ebe9eb183b4cc60432b28304f5" content_type="model/obj" file="639d03c006b1_mesh_64a04cd634b77126aa913740ceb31eb81bbe79ebe9eb183b4cc60432b28304f5.obj" />
+    <mesh name="object0_95cd01ac8727_mesh_301b0e4e9ad23bf8dde07a08826c83e42af1da807c2090df3d8ce959993b0881" content_type="model/obj" file="95cd01ac8727_mesh_301b0e4e9ad23bf8dde07a08826c83e42af1da807c2090df3d8ce959993b0881.obj" />
+    <mesh name="object0_9b8670796d87_mesh_8ac0b9df099faf5fbd82cda2c12871db49a707d5d04a71af52206c4f1d736cf3" content_type="model/obj" file="9b8670796d87_mesh_8ac0b9df099faf5fbd82cda2c12871db49a707d5d04a71af52206c4f1d736cf3.obj" />
+    <mesh name="object0_9dfc3aac2f56_mesh_04b3192669616e811f95947555323a86f9f0ddc64e8d7e12c29ad31d6c7c4b76" content_type="model/obj" file="9dfc3aac2f56_mesh_04b3192669616e811f95947555323a86f9f0ddc64e8d7e12c29ad31d6c7c4b76.obj" />
+    <mesh name="object0_bf216e7add9b_mesh_dfce4e23849eb71a343b3dd832c98c553c702e2fd49dcbe452cdc4db9a50c4ce" content_type="model/obj" file="bf216e7add9b_mesh_dfce4e23849eb71a343b3dd832c98c553c702e2fd49dcbe452cdc4db9a50c4ce.obj" />
+    <mesh name="object0_4e9b6c5cd5c9_mesh_89190745d63abe17c9958726eda3fe432be12be787d0cac400d2c04ee105a608" content_type="model/obj" file="4e9b6c5cd5c9_mesh_89190745d63abe17c9958726eda3fe432be12be787d0cac400d2c04ee105a608.obj" />
+    <mesh name="object0_11c38efe5f25_mesh_6fd0a67157d6e404901c708bc8364d433cbd7b5e5541e6a7fc00d14d2026e228" content_type="model/obj" file="11c38efe5f25_mesh_6fd0a67157d6e404901c708bc8364d433cbd7b5e5541e6a7fc00d14d2026e228.obj" />
+    <mesh name="object0_41cd0343da0e_mesh_672ad1defb0b531ff1d02971513c29def3409a92f560913e33e52e48b5c70032" content_type="model/obj" file="41cd0343da0e_mesh_672ad1defb0b531ff1d02971513c29def3409a92f560913e33e52e48b5c70032.obj" />
+    <mesh name="object0_95203a19d6f6_mesh_ca4a52b5af9c354c24666eb63d980f4155594343394ca5d53e4114f235c809b6" content_type="model/obj" file="95203a19d6f6_mesh_ca4a52b5af9c354c24666eb63d980f4155594343394ca5d53e4114f235c809b6.obj" />
+    <mesh name="object0_fa2ddbd0a8c0_mesh_8c276def195f39106e3fa60b212077ac3938b59e18822444b81d7ba6b6a8f070" content_type="model/obj" file="fa2ddbd0a8c0_mesh_8c276def195f39106e3fa60b212077ac3938b59e18822444b81d7ba6b6a8f070.obj" />
+    <mesh name="object0_35aac6803bdc_mesh_8c7f478e21eb928f2ec82b6b471550dbea246cb18771161c30902f850b460e9c" content_type="model/obj" file="35aac6803bdc_mesh_8c7f478e21eb928f2ec82b6b471550dbea246cb18771161c30902f850b460e9c.obj" />
+    <mesh name="object0_c5383a7e4a41_mesh_618d7c9f0d548002bc42b4fabad5a3b9944c74b226fe5c51fb57eed1557c754c" content_type="model/obj" file="c5383a7e4a41_mesh_618d7c9f0d548002bc42b4fabad5a3b9944c74b226fe5c51fb57eed1557c754c.obj" />
+    <mesh name="object0_41ea75ee3c44_mesh_a31b04027ec6d02252897e56191717cec90610a8c82f860c9309ea1fe9ed1366" content_type="model/obj" file="41ea75ee3c44_mesh_a31b04027ec6d02252897e56191717cec90610a8c82f860c9309ea1fe9ed1366.obj" />
+    <mesh name="object0_8bac70530e2c_mesh_7b24d35acfd060a3a84aee2f643d846f291320f53db54906739853f08974ddb1" content_type="model/obj" file="8bac70530e2c_mesh_7b24d35acfd060a3a84aee2f643d846f291320f53db54906739853f08974ddb1.obj" />
+    <mesh name="object0_0b9aef111712_mesh_dcc56b431f351b69fcb703084cfdeaa790af93b54b107637d9ab7f1df0d93afe" content_type="model/obj" file="0b9aef111712_mesh_dcc56b431f351b69fcb703084cfdeaa790af93b54b107637d9ab7f1df0d93afe.obj" />
+    <mesh name="object0_97b8629b2d22_mesh_9e7a47c856f3c603d08be98e105acd2a15af4170ad645be7d613401aa361d73d" content_type="model/obj" file="97b8629b2d22_mesh_9e7a47c856f3c603d08be98e105acd2a15af4170ad645be7d613401aa361d73d.obj" />
+    <mesh name="object0_dc1802699112_mesh_4a43048381f075e85315ce6cc75259e4f47d05dc5082dc1054a01c597e48642a" content_type="model/obj" file="dc1802699112_mesh_4a43048381f075e85315ce6cc75259e4f47d05dc5082dc1054a01c597e48642a.obj" />
+    <mesh name="object0_e42f6f110f6a_mesh_065d7d6509730b5e9f69ac306bcce306284058a7e91786b90efbedb4c42d3c47" content_type="model/obj" file="e42f6f110f6a_mesh_065d7d6509730b5e9f69ac306bcce306284058a7e91786b90efbedb4c42d3c47.obj" />
+    <mesh name="object0_f75cfb525f26_mesh_995fe9f94f85bd7c94b7cd5a3b4e1937ac1a1b34a23efd46b8d45d27851a8498" content_type="model/obj" file="f75cfb525f26_mesh_995fe9f94f85bd7c94b7cd5a3b4e1937ac1a1b34a23efd46b8d45d27851a8498.obj" />
+    <mesh name="object0_fe20e54f312e_mesh_2a0ad7639bef113325f7c3e9980896a4802824bc3d09974758b6ec72ab5547bd" content_type="model/obj" file="fe20e54f312e_mesh_2a0ad7639bef113325f7c3e9980896a4802824bc3d09974758b6ec72ab5547bd.obj" />
+    <mesh name="object0_8e79510da245_mesh_b7f566dd3253d10948f206e658cf9b477c6839dc404ddf145548d04fad292c61" content_type="model/obj" file="8e79510da245_mesh_b7f566dd3253d10948f206e658cf9b477c6839dc404ddf145548d04fad292c61.obj" />
+    <mesh name="object0_55886780d93a_mesh_9dc57f9d958da87288dd96bbe3f741f96c6d1604c9d648690df9cd7affb98760" content_type="model/obj" file="55886780d93a_mesh_9dc57f9d958da87288dd96bbe3f741f96c6d1604c9d648690df9cd7affb98760.obj" />
+    <mesh name="object0_a9cd84f5d33e_mesh_eaa88ea944715e2c2804bc7deadfde76feb865d423c5821c867f74e538ef7fa3" content_type="model/obj" file="a9cd84f5d33e_mesh_eaa88ea944715e2c2804bc7deadfde76feb865d423c5821c867f74e538ef7fa3.obj" />
+    <mesh name="object0_43038d775c6c_mesh_50e87807dd4026d7d33c1a66482e8777e56a3bd1ac25058d53be884c2c861956" content_type="model/obj" file="43038d775c6c_mesh_50e87807dd4026d7d33c1a66482e8777e56a3bd1ac25058d53be884c2c861956.obj" />
+    <mesh name="object0_b92052aae403_mesh_ade5c36db043fb420ec7a68ddf31d325d193fda8783e5c249f2b9a1a260875d6" content_type="model/obj" file="b92052aae403_mesh_ade5c36db043fb420ec7a68ddf31d325d193fda8783e5c249f2b9a1a260875d6.obj" />
+    <mesh name="object0_378ec654ad3f_mesh_17c0e7a8e9520c5fc036f25a5cc962cfd9e06ff80894a9f5260c91d69e90a241" content_type="model/obj" file="378ec654ad3f_mesh_17c0e7a8e9520c5fc036f25a5cc962cfd9e06ff80894a9f5260c91d69e90a241.obj" />
+    <mesh name="object0_093331acf5eb_mesh_0349036a57e98868d4afacc7c1fc46a6584cd2468888676990bcb0232336a4f9" content_type="model/obj" file="093331acf5eb_mesh_0349036a57e98868d4afacc7c1fc46a6584cd2468888676990bcb0232336a4f9.obj" />
+    <mesh name="object0_a93b795be793_mesh_d6ab676827b8c4bcf4638650133e03fb3bfd634f9c7f5f75a3ef7606e391c224" content_type="model/obj" file="a93b795be793_mesh_d6ab676827b8c4bcf4638650133e03fb3bfd634f9c7f5f75a3ef7606e391c224.obj" />
+    <mesh name="object0_fab899d5e5b7_mesh_038f0b900e3573738747b6e7874b6bf5cc5314992a4cf187c31f99c1370821b4" content_type="model/obj" file="fab899d5e5b7_mesh_038f0b900e3573738747b6e7874b6bf5cc5314992a4cf187c31f99c1370821b4.obj" />
+    <mesh name="object0_f8a6c0cc2850_mesh_dc22b9634a7769ea0cf89e6a65498366bd4f37687f0c24e401c431a4e7e42c3d" content_type="model/obj" file="f8a6c0cc2850_mesh_dc22b9634a7769ea0cf89e6a65498366bd4f37687f0c24e401c431a4e7e42c3d.obj" />
+    <mesh name="object0_38728b7dd649_mesh_84320cd5b77f47af5ac0d2fcd203c6f9c4bf97c0f5739c767c89ee93c747996d" content_type="model/obj" file="38728b7dd649_mesh_84320cd5b77f47af5ac0d2fcd203c6f9c4bf97c0f5739c767c89ee93c747996d.obj" />
+    <mesh name="object0_3e180b3157ab_mesh_f9c57ca22bd9e20bec1adba1bda03a700b4fa60d00dd6f9e96fa2094f101612b" content_type="model/obj" file="3e180b3157ab_mesh_f9c57ca22bd9e20bec1adba1bda03a700b4fa60d00dd6f9e96fa2094f101612b.obj" />
+    <mesh name="object0_e6b9a1f075b8_mesh_23b863d41e02ce324e285f0dca773cc5846b2c66f57e5028863989e50bce4852" content_type="model/obj" file="e6b9a1f075b8_mesh_23b863d41e02ce324e285f0dca773cc5846b2c66f57e5028863989e50bce4852.obj" />
+    <mesh name="object0_f87a9602cead_mesh_fc8a30b1a15c0c9992b37f12daf27ea0c86e3b1d9d0d0c01af1f676245f7aa37" content_type="model/obj" file="f87a9602cead_mesh_fc8a30b1a15c0c9992b37f12daf27ea0c86e3b1d9d0d0c01af1f676245f7aa37.obj" />
+    <mesh name="object0_5e29b6356ad3_mesh_8cb2450c3771e7c6952fd614d9d29ce80c6e86d04025390ed1184434c9c65f84" content_type="model/obj" file="5e29b6356ad3_mesh_8cb2450c3771e7c6952fd614d9d29ce80c6e86d04025390ed1184434c9c65f84.obj" />
+    <mesh name="object0_3f437a33f1c0_mesh_dae3186ff4378825cf94b6300e18afd97c776b34001033ab6cfda8a3f1585173" content_type="model/obj" file="3f437a33f1c0_mesh_dae3186ff4378825cf94b6300e18afd97c776b34001033ab6cfda8a3f1585173.obj" />
+    <mesh name="object0_664879af1b0e_mesh_8b013df29ad102eeb51feec5b1b94776f07b6b4f8ab2e7dc653f374fd4659ce3" content_type="model/obj" file="664879af1b0e_mesh_8b013df29ad102eeb51feec5b1b94776f07b6b4f8ab2e7dc653f374fd4659ce3.obj" />
+    <mesh name="object0_1125816409f2_mesh_97ca0dba0b5e35e5a72140427133472764753300ece1ccb4be22ff35099d6084" content_type="model/obj" file="1125816409f2_mesh_97ca0dba0b5e35e5a72140427133472764753300ece1ccb4be22ff35099d6084.obj" />
+    <mesh name="object0_7ea7febd2c57_mesh_19eb340d2f930a7572ad8a7013487750353417073294949a7871d870675c2244" content_type="model/obj" file="7ea7febd2c57_mesh_19eb340d2f930a7572ad8a7013487750353417073294949a7871d870675c2244.obj" />
+    <mesh name="object0_62c20da121c5_mesh_4ef999a6afc9fe102777a607feb1f3ffb1a93ab9588eceaa7657d64ca2be0dc0" content_type="model/obj" file="62c20da121c5_mesh_4ef999a6afc9fe102777a607feb1f3ffb1a93ab9588eceaa7657d64ca2be0dc0.obj" />
+    <mesh name="object0_7d746b0b1ec6_mesh_515fe348a55dc0db6c6ebd36fde2fc56145e610350987503a878985b42fc7890" content_type="model/obj" file="7d746b0b1ec6_mesh_515fe348a55dc0db6c6ebd36fde2fc56145e610350987503a878985b42fc7890.obj" />
+    <mesh name="object0_469ec7db0df8_mesh_da7d07fa935491c9415a3e7dd44da472bf993da89e2f83e4b641c71b17881251" content_type="model/obj" file="469ec7db0df8_mesh_da7d07fa935491c9415a3e7dd44da472bf993da89e2f83e4b641c71b17881251.obj" />
+    <mesh name="object0_5bd313f7615e_mesh_1d1f207d36f517298bc6184d3b852da01b520da261480fd03f3040cfd7be6d78" content_type="model/obj" file="5bd313f7615e_mesh_1d1f207d36f517298bc6184d3b852da01b520da261480fd03f3040cfd7be6d78.obj" />
+    <mesh name="object0_7bc1a29e2780_mesh_e0a434435c44427a7703df6b49a4834ab223042b55299000f508aace929f9390" content_type="model/obj" file="7bc1a29e2780_mesh_e0a434435c44427a7703df6b49a4834ab223042b55299000f508aace929f9390.obj" />
+    <mesh name="object0_df0e8a65b37e_mesh_aaa538613b48679550cf7bb6c363dbb02988c70e0ae801a62fc1e42da387100b" content_type="model/obj" file="df0e8a65b37e_mesh_aaa538613b48679550cf7bb6c363dbb02988c70e0ae801a62fc1e42da387100b.obj" />
+    <mesh name="object0_341ae8237c5b_mesh_8359ae76d484e911b0ffaf3d349ad15a762f24179a2ff352acdf33823445f918" content_type="model/obj" file="341ae8237c5b_mesh_8359ae76d484e911b0ffaf3d349ad15a762f24179a2ff352acdf33823445f918.obj" />
+    <mesh name="object0_0ddf18a82ded_mesh_30060d4afb0cec2bbbafa6b3d788fc8f701c2e4c7943215c7367c27eeb18059d" content_type="model/obj" file="0ddf18a82ded_mesh_30060d4afb0cec2bbbafa6b3d788fc8f701c2e4c7943215c7367c27eeb18059d.obj" />
+    <mesh name="object0_9dd6dd2801cd_mesh_b7eb522e0b6d056db92d2d9414566eb10441e6f6b0f3ba88ff3f6dfa59cdff79" content_type="model/obj" file="9dd6dd2801cd_mesh_b7eb522e0b6d056db92d2d9414566eb10441e6f6b0f3ba88ff3f6dfa59cdff79.obj" />
+    <mesh name="object0_cb317c536714_mesh_09ff999f00f3b52ff9ab21b9162f2468d3a6528399b3b3b482a9407549ca6797" content_type="model/obj" file="cb317c536714_mesh_09ff999f00f3b52ff9ab21b9162f2468d3a6528399b3b3b482a9407549ca6797.obj" />
+    <mesh name="object0_25bd4ab2de3e_mesh_fc06e89b2a5903c5e59422163b4ec017e7564d5ccf293cff5acdb7c674f5433a" content_type="model/obj" file="25bd4ab2de3e_mesh_fc06e89b2a5903c5e59422163b4ec017e7564d5ccf293cff5acdb7c674f5433a.obj" />
+    <mesh name="object0_d48955cad613_mesh_ba5f92ced22ccf68a5ec122f276b0076ff856f73adcfb7171651203a98ce4d84" content_type="model/obj" file="d48955cad613_mesh_ba5f92ced22ccf68a5ec122f276b0076ff856f73adcfb7171651203a98ce4d84.obj" />
+    <mesh name="object0_7934823d3785_mesh_9998b423e9a8c1ed38c06995db7aed8c695411fe3beb5ff0ea9392d7fff96533" content_type="model/obj" file="7934823d3785_mesh_9998b423e9a8c1ed38c06995db7aed8c695411fe3beb5ff0ea9392d7fff96533.obj" />
+  </asset>
+  <worldbody>
+    <light pos="0 0 4" dir="0 0 -1" directional="true" />
+    <geom name="ground" group="2" type="plane" size="10 10 0.1" rgba="0.22 0.25 0.28 1" />
+    <body name="pelvis">
+      <inertial pos="0 0 -0.07605" mass="3.813" diaginertia="0.010549 0.0093089 0.0079184" />
+      <joint name="robot_free" type="free" />
+      <geom name="pelvis_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 0.2 0.2 1" mesh="robot_0b6273d4e312_mesh_5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31" />
+      <body name="pelvis_contour_link">
+        <inertial pos="0 0 0" mass="0.001" diaginertia="1e-07 1e-07 1e-07" />
+        <geom name="pelvis_contour_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_3cb27006aad2_mesh_5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420" />
+        <geom name="pelvis_contour_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_3cb27006aad2_mesh_5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420" />
+      </body>
+      <body name="left_hip_pitch_link" pos="0 0.064452 -0.1027">
+        <inertial pos="0.002741 0.047791 -0.02606" mass="1.35" diaginertia="0.00181517 0.00153422 0.00116212" />
+        <joint name="left_hip_pitch_joint" pos="0 0 0" axis="0 1 0" range="-2.53069972992 2.87979984283" damping="0" frictionloss="0" armature="0.01017752" />
+        <geom name="left_hip_pitch_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 0.2 0.2 1" mesh="robot_1788a500b15b_mesh_4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4" />
+        <geom name="left_hip_pitch_link_collision_0" type="mesh" rgba="0.2 0.2 0.2 1" mesh="robot_1788a500b15b_mesh_4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4" />
+        <body name="left_hip_roll_link" pos="0 0.052 -0.030465" quat="0.996179 0 -0.0873386 0">
+          <inertial pos="0.029812 -0.001045 -0.087934" mass="1.52" diaginertia="0.00254986 0.00241169 0.00148755" />
+          <joint name="left_hip_roll_joint" pos="0 0 0" axis="1 0 0" range="-0.523599922657 2.9670996666" damping="0" frictionloss="0" armature="0.025101925" />
+          <geom name="left_hip_roll_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_f07c3895e107_mesh_91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf" />
+          <geom name="left_hip_roll_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_f07c3895e107_mesh_91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf" />
+          <body name="left_hip_yaw_link" pos="0.025001 0 -0.12412">
+            <inertial pos="-0.057709 -0.010981 -0.15078" mass="1.702" diaginertia="0.00776166 0.00717575 0.00160139" />
+            <joint name="left_hip_yaw_joint" pos="0 0 0" axis="0 0 1" range="-2.75760006905 2.75760006905" damping="0" frictionloss="0" armature="0.01017752" />
+            <geom name="left_hip_yaw_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_7740f9a523ab_mesh_a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b" />
+            <geom name="left_hip_yaw_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_7740f9a523ab_mesh_a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b" />
+            <body name="left_knee_link" pos="-0.078273 0.0021489 -0.17734" quat="0.996179 0 0.0873386 0">
+              <inertial pos="0.005457 0.003964 -0.12074" mass="1.932" diaginertia="0.0113804 0.0112778 0.00146458" />
+              <joint name="left_knee_joint" pos="0 0 0" axis="0 1 0" range="-0.0872669965029 2.87979984283" damping="0" frictionloss="0" armature="0.025101925" />
+              <geom name="left_knee_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_1a66817d60b6_mesh_8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477" />
+              <geom name="left_knee_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_1a66817d60b6_mesh_8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477" />
+              <body name="left_ankle_pitch_link" pos="0 -9.4445e-05 -0.30001">
+                <inertial pos="-0.007269 0 0.011137" mass="0.074" diaginertia="1.89e-05 1.40805e-05 6.9195e-06" />
+                <joint name="left_ankle_pitch_joint" pos="0 0 0" axis="0 1 0" range="-0.872669935226 0.523599922657" damping="0" frictionloss="0" armature="0.00721945" />
+                <geom name="left_ankle_pitch_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_725fd177f469_mesh_d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d" />
+                <geom name="left_ankle_pitch_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_725fd177f469_mesh_d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d" />
+                <body name="left_ankle_roll_link" pos="0 0 -0.017558">
+                  <inertial pos="0.026505 0 -0.016425" mass="0.608" diaginertia="0.00167218 0.0016161 0.000217621" />
+                  <joint name="left_ankle_roll_joint" pos="0 0 0" axis="1 0 0" range="-0.261799961329 0.261799961329" damping="0" frictionloss="0" armature="0.00721945" />
+                  <geom name="left_ankle_roll_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 0.2 0.2 1" mesh="robot_7446322486b8_mesh_c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f" />
+                  <geom name="left_ankle_roll_link_collision_0" size="0.005" pos="-0.05 0.025 -0.03" rgba="0.2 0.2 0.2 1" />
+                  <geom name="left_ankle_roll_link_collision_1" size="0.005" pos="-0.05 -0.025 -0.03" rgba="0.2 0.2 0.2 1" />
+                  <geom name="left_ankle_roll_link_collision_2" size="0.005" pos="0.12 0.03 -0.03" rgba="0.2 0.2 0.2 1" />
+                  <geom name="left_ankle_roll_link_collision_3" size="0.005" pos="0.12 -0.03 -0.03" rgba="0.2 0.2 0.2 1" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="right_hip_pitch_link" pos="0 -0.064452 -0.1027">
+        <inertial pos="0.002741 -0.047791 -0.02606" mass="1.35" diaginertia="0.00181517 0.00153422 0.00116212" />
+        <joint name="right_hip_pitch_joint" pos="0 0 0" axis="0 1 0" range="-2.53069972992 2.87979984283" damping="0" frictionloss="0" armature="0.01017752" />
+        <geom name="right_hip_pitch_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 0.2 0.2 1" mesh="robot_cc564e5a8480_mesh_e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6" />
+        <geom name="right_hip_pitch_link_collision_0" type="mesh" rgba="0.2 0.2 0.2 1" mesh="robot_cc564e5a8480_mesh_e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6" />
+        <body name="right_hip_roll_link" pos="0 -0.052 -0.030465" quat="0.996179 0 -0.0873386 0">
+          <inertial pos="0.029812 0.001045 -0.087934" mass="1.52" diaginertia="0.00254986 0.00241169 0.00148755" />
+          <joint name="right_hip_roll_joint" pos="0 0 0" axis="1 0 0" range="-2.9670996666 0.523599922657" damping="0" frictionloss="0" armature="0.025101925" />
+          <geom name="right_hip_roll_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_b08e55308f32_mesh_4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6" />
+          <geom name="right_hip_roll_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_b08e55308f32_mesh_4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6" />
+          <body name="right_hip_yaw_link" pos="0.025001 0 -0.12412">
+            <inertial pos="-0.057709 0.010981 -0.15078" mass="1.702" diaginertia="0.00776166 0.00717575 0.00160139" />
+            <joint name="right_hip_yaw_joint" pos="0 0 0" axis="0 0 1" range="-2.75760006905 2.75760006905" damping="0" frictionloss="0" armature="0.01017752" />
+            <geom name="right_hip_yaw_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_d6e30f418b8a_mesh_e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668" />
+            <geom name="right_hip_yaw_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_d6e30f418b8a_mesh_e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668" />
+            <body name="right_knee_link" pos="-0.078273 -0.0021489 -0.17734" quat="0.996179 0 0.0873386 0">
+              <inertial pos="0.005457 -0.003964 -0.12074" mass="1.932" diaginertia="0.011374 0.0112843 0.00146452" />
+              <joint name="right_knee_joint" pos="0 0 0" axis="0 1 0" range="-0.0872669965029 2.87979984283" damping="0" frictionloss="0" armature="0.025101925" />
+              <geom name="right_knee_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_655ce4402601_mesh_63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8" />
+              <geom name="right_knee_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_655ce4402601_mesh_63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8" />
+              <body name="right_ankle_pitch_link" pos="0 9.4445e-05 -0.30001">
+                <inertial pos="-0.007269 0 0.011137" mass="0.074" diaginertia="1.89e-05 1.40805e-05 6.9195e-06" />
+                <joint name="right_ankle_pitch_joint" pos="0 0 0" axis="0 1 0" range="-0.872669935226 0.523599922657" damping="0" frictionloss="0" armature="0.00721945" />
+                <geom name="right_ankle_pitch_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_bc6de1280789_mesh_15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9" />
+                <geom name="right_ankle_pitch_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_bc6de1280789_mesh_15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9" />
+                <body name="right_ankle_roll_link" pos="0 0 -0.017558">
+                  <inertial pos="0.026505 0 -0.016425" mass="0.608" diaginertia="0.00167218 0.0016161 0.000217621" />
+                  <joint name="right_ankle_roll_joint" pos="0 0 0" axis="1 0 0" range="-0.261799961329 0.261799961329" damping="0" frictionloss="0" armature="0.00721945" />
+                  <geom name="right_ankle_roll_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 0.2 0.2 1" mesh="robot_c6f860f170a7_mesh_4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5" />
+                  <geom name="right_ankle_roll_link_collision_0" size="0.005" pos="-0.05 0.025 -0.03" rgba="0.2 0.2 0.2 1" />
+                  <geom name="right_ankle_roll_link_collision_1" size="0.005" pos="-0.05 -0.025 -0.03" rgba="0.2 0.2 0.2 1" />
+                  <geom name="right_ankle_roll_link_collision_2" size="0.005" pos="0.12 0.03 -0.03" rgba="0.2 0.2 0.2 1" />
+                  <geom name="right_ankle_roll_link_collision_3" size="0.005" pos="0.12 -0.03 -0.03" rgba="0.2 0.2 0.2 1" />
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="waist_yaw_link">
+        <inertial pos="0.003494 0.000233 0.018034" mass="0.214" diaginertia="0.000163531 0.000107714 0.000102205" />
+        <joint name="waist_yaw_joint" pos="0 0 0" axis="0 0 1" range="-2.61800003052 2.61800003052" damping="0" frictionloss="0" armature="0.01017752" />
+        <geom name="waist_yaw_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_86aef86b83bd_mesh_ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c" />
+        <body name="waist_roll_link" pos="-0.0039635 0 0.044">
+          <inertial pos="0 2.3e-05 0" mass="0.086" diaginertia="8.245e-06 7.079e-06 6.339e-06" />
+          <joint name="waist_roll_joint" pos="0 0 0" axis="1 0 0" range="-0.519999921322 0.519999921322" damping="0" frictionloss="0" armature="0.00721945" />
+          <geom name="waist_roll_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_503353cd709b_mesh_b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97" />
+          <body name="torso_link">
+            <inertial pos="0.000931 0.000346 0.15082" mass="6.78" diaginertia="0.0591438 0.0470139 0.0255583" />
+            <joint name="waist_pitch_joint" pos="0 0 0" axis="0 1 0" range="-0.519999921322 0.519999921322" damping="0" frictionloss="0" armature="0.00721945" />
+            <geom name="torso_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_630ca00a0532_mesh_11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723" />
+            <geom name="torso_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_630ca00a0532_mesh_11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723" />
+            <body name="logo_link" pos="0.0039635 0 -0.044">
+              <inertial pos="0 0 0" mass="0.001" diaginertia="1e-07 1e-07 1e-07" />
+              <geom name="logo_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 0.2 0.2 1" mesh="robot_4b69ec9b85fe_mesh_8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b" />
+              <geom name="logo_link_collision_0" type="mesh" rgba="0.2 0.2 0.2 1" mesh="robot_4b69ec9b85fe_mesh_8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b" />
+            </body>
+            <body name="head_link" pos="0.0039635 0 -0.044">
+              <inertial pos="0.005267 0.000299 0.449869" mass="1.036" diaginertia="0.00418528 0.00408711 0.00180579" />
+              <geom name="head_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.2 0.2 0.2 1" mesh="robot_ce4868c1fa4c_mesh_005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411" />
+              <geom name="head_link_collision_0" type="mesh" rgba="0.2 0.2 0.2 1" mesh="robot_ce4868c1fa4c_mesh_005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411" />
+            </body>
+            <body name="imu_in_torso" pos="-0.03959 -0.00224 0.14792">
+              <inertial pos="0 0 0" mass="0.001" diaginertia="1e-07 1e-07 1e-07" />
+            </body>
+            <body name="d435_link" pos="0.0576235 0.01753 0.42987" quat="0.91496 0 0.403545 0">
+              <inertial pos="0 0 0" mass="0.001" diaginertia="1e-07 1e-07 1e-07" />
+            </body>
+            <body name="mid360_link" pos="0.0002835 3e-05 0.41618" quat="0.999799 0 0.0200699 0">
+              <inertial pos="0 0 0" mass="0.001" diaginertia="1e-07 1e-07 1e-07" />
+            </body>
+            <body name="left_shoulder_pitch_link" pos="0.0039563 0.10022 0.24778" quat="0.990264 0.139201 1.38722e-05 -9.86868e-05">
+              <inertial pos="0 0.035892 -0.011628" mass="0.718" diaginertia="0.000465864 0.000432842 0.000406394" />
+              <joint name="left_shoulder_pitch_joint" pos="0 0 0" axis="0 1 0" range="-3.08919978142 2.67039990425" damping="0" frictionloss="0" armature="0.003609725" />
+              <geom name="left_shoulder_pitch_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_427a95c42497_mesh_f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52" />
+              <geom name="left_shoulder_pitch_link_collision_0" size="0.03 0.025" pos="0 0.04 -0.01" quat="0.707107 0 0.707107 0" type="capsule" rgba="0.7 0.7 0.7 1" />
+              <body name="left_shoulder_roll_link" pos="0 0.038 -0.013831" quat="0.990268 -0.139172 0 0">
+                <inertial pos="-0.000227 0.00727 -0.063243" mass="0.643" diaginertia="0.000691311 0.000618011 0.000388977" />
+                <joint name="left_shoulder_roll_joint" pos="0 0 0" axis="1 0 0" range="-1.58819997311 2.25149965286" damping="0" frictionloss="0" armature="0.003609725" />
+                <geom name="left_shoulder_roll_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_cfc55e5d2e8d_mesh_fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88" />
+                <geom name="left_shoulder_roll_link_collision_0" size="0.03 0.015" pos="-0.004 0.006 -0.053" type="capsule" rgba="0.7 0.7 0.7 1" />
+                <body name="left_shoulder_yaw_link" pos="0 0.00624 -0.1032">
+                  <inertial pos="0.010773 -0.002949 -0.072009" mass="0.734" diaginertia="0.00106187 0.00103217 0.000400661" />
+                  <joint name="left_shoulder_yaw_joint" pos="0 0 0" axis="0 0 1" range="-2.61800003052 2.61800003052" damping="0" frictionloss="0" armature="0.003609725" />
+                  <geom name="left_shoulder_yaw_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_6f2ed956d406_mesh_1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e" />
+                  <geom name="left_shoulder_yaw_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_6f2ed956d406_mesh_1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e" />
+                  <body name="left_elbow_link" pos="0.015783 0 -0.080518">
+                    <inertial pos="0.064956 0.004454 -0.010062" mass="0.6" diaginertia="0.000443035 0.000421612 0.000259353" />
+                    <joint name="left_elbow_joint" pos="0 0 0" axis="0 1 0" range="-1.04719984531 2.09439969063" damping="0" frictionloss="0" armature="0.003609725" />
+                    <geom name="left_elbow_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_832659d9e238_mesh_fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3" />
+                    <geom name="left_elbow_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_832659d9e238_mesh_fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3" />
+                    <body name="left_wrist_roll_link" pos="0.1 0.00188791 -0.01">
+                      <inertial pos="0.0171394 0.000537591 4.8864e-07" mass="0.085445" diaginertia="5.48211e-05 4.96646e-05 3.57798e-05" />
+                      <joint name="left_wrist_roll_joint" pos="0 0 0" axis="1 0 0" range="-1.97221982479 1.97221982479" damping="0" frictionloss="0" armature="0.003609725" />
+                      <geom name="left_wrist_roll_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_cca2fdb2cf58_mesh_edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c" />
+                      <geom name="left_wrist_roll_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_cca2fdb2cf58_mesh_edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c" />
+                      <body name="left_wrist_pitch_link" pos="0.038 0 0">
+                        <inertial pos="0.0229999 -0.00111685 -0.00111658" mass="0.48405" diaginertia="0.000430353 0.000429873 0.000164648" />
+                        <joint name="left_wrist_pitch_joint" pos="0 0 0" axis="0 1 0" range="-1.6144298315 1.6144298315" damping="0" frictionloss="0" armature="0.00425" />
+                        <geom name="left_wrist_pitch_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_5011a86de686_mesh_b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9" />
+                        <geom name="left_wrist_pitch_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_5011a86de686_mesh_b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9" />
+                        <body name="left_wrist_yaw_link" pos="0.046 0 0">
+                          <inertial pos="0.0220038 0.000494851 0.000538611" mass="0.0845765" diaginertia="5.97564e-05 5.09807e-05 3.75684e-05" />
+                          <joint name="left_wrist_yaw_joint" pos="0 0 0" axis="0 0 1" range="-1.6144298315 1.6144298315" damping="0" frictionloss="0" armature="0.00425" />
+                          <geom name="left_wrist_yaw_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_20bb7f2f0a5a_mesh_83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b" />
+                          <geom name="left_wrist_yaw_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_20bb7f2f0a5a_mesh_83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b" />
+                          <body name="L_hand_base_link" pos="0.0415 0 0" quat="0.707107 0 0 0.707107">
+                            <inertial pos="-0.00125805 -0.0694418 -0.00181116" quat="0.702795 0.710814 0.0177455 -0.0225313" mass="0.38756" diaginertia="0.000598652 0.000500492 0.000184612" />
+                            <geom name="L_hand_base_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_64724390ccd5_mesh_33ab4e97801bd5421903a78f5977a44e477ae8653eaf32358d35633e465411e0" />
+                            <geom name="L_hand_base_link_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_64724390ccd5_mesh_33ab4e97801bd5421903a78f5977a44e477ae8653eaf32358d35633e465411e0" />
+                            <body name="L_thumb_proximal_base" pos="-0.01696 -0.0691 0.02045" quat="-0.499998 -0.5 0.5 -0.500002">
+                              <inertial pos="0.00488172 0.000387829 -0.00722" quat="0.380792 0.412253 0.515906 0.647214" mass="0.00483" diaginertia="2.13881e-07 1.68735e-07 1.24674e-07" />
+                              <joint name="L_thumb_proximal_yaw_joint" pos="0 0 0" axis="0 0 1" range="-0.0999999940395 1.29999983311" armature="0.01" damping="0" frictionloss="0" />
+                              <geom name="L_thumb_proximal_base_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_2c04c54678c4_mesh_d87cb704d80de840555d0a393117d32f9bd5e91425e0458363e0a799aa4e5339" />
+                              <geom name="L_thumb_proximal_base_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_2c04c54678c4_mesh_d87cb704d80de840555d0a393117d32f9bd5e91425e0458363e0a799aa4e5339" />
+                              <body name="L_thumb_proximal" pos="0.0099867 0.0098242 -0.0089" quat="0.704571 -0.704573 -0.0598169 0.0598167">
+                                <inertial pos="0.0219358 -0.0127901 -0.00803847" quat="0.24672 0.662327 -0.24718 0.662838" mass="0.05759" diaginertia="1.70013e-05 1.42937e-05 5.29607e-06" />
+                                <joint name="L_thumb_proximal_pitch_joint" pos="0 0 0" axis="0 0 -1" range="-0.0999999940395 0.600000023842" armature="0.01" damping="0" frictionloss="0" />
+                                <geom name="L_thumb_proximal_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_65df8f6fb091_mesh_9f35b78a9cab1007ac8b73023a5862ed055d33951b5742f9a783997d38e99551" />
+                                <geom name="L_thumb_proximal_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_65df8f6fb091_mesh_9f35b78a9cab1007ac8b73023a5862ed055d33951b5742f9a783997d38e99551" />
+                                <body name="L_thumb_intermediate" pos="0.04407 -0.034553 -0.0008">
+                                  <inertial pos="0.00955369 0.00162853 -0.00719989" quat="0.343972 0.617729 -0.344138 0.617789" mass="0.00985" diaginertia="1.28966e-06 1.22915e-06 5.82719e-07" />
+                                  <joint name="L_thumb_intermediate_joint" pos="0 0 0" axis="0 0 -1" range="0 0.799999952316" armature="0.01" damping="0" frictionloss="0" />
+                                  <geom name="L_thumb_intermediate_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_ee554f2de102_mesh_7e93b55f2ae73fe0f62cd27e81d8a4620211068cb1c9b25e6414e802a37541ee" />
+                                  <geom name="L_thumb_intermediate_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_ee554f2de102_mesh_7e93b55f2ae73fe0f62cd27e81d8a4620211068cb1c9b25e6414e802a37541ee" />
+                                  <body name="L_thumb_distal" pos="0.020248 -0.010156 -0.0012">
+                                    <inertial pos="0.00928875 -0.00495297 -0.00600331" quat="0.303201 0.64124 -0.296517 0.639499" mass="0.00552" diaginertia="3.37472e-07 3.27117e-07 1.19552e-07" />
+                                    <joint name="L_thumb_distal_joint" pos="0 0 0" axis="0 0 -1" range="0 1.20000004768" armature="0.01" damping="0" frictionloss="0" />
+                                    <geom name="L_thumb_distal_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_460af915d079_mesh_b677bcdcddcd90ff4b005f83daa9e50eb4003d5e67ea4eeefbf857718716c164" />
+                                    <geom name="L_thumb_distal_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_460af915d079_mesh_b677bcdcddcd90ff4b005f83daa9e50eb4003d5e67ea4eeefbf857718716c164" />
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                            <body name="L_index_proximal" pos="0.00028533 -0.13653 0.032268" quat="0.999848 -0.0174526 0 0">
+                              <inertial pos="0.00129672 -0.0119337 -0.00600011" quat="0.420776 0.565341 -0.426054 0.567287" mass="0.01229" diaginertia="2.05873e-06 1.95619e-06 5.46223e-07" />
+                              <joint name="L_index_proximal_joint" pos="0 0 0" axis="0 0 -1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                              <geom name="L_index_proximal_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_19fa93d6e7ce_mesh_8c601e7aa8e1c91310a75190dfb6b95a8dc981b707e5f104f9ca9ecbea118b34" />
+                              <geom name="L_index_proximal_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_19fa93d6e7ce_mesh_8c601e7aa8e1c91310a75190dfb6b95a8dc981b707e5f104f9ca9ecbea118b34" />
+                              <body name="L_index_intermediate" pos="-0.0024229 -0.032041 -0.001">
+                                <inertial pos="0.00217529 -0.0195678 -0.00499997" quat="0.279428 0.648859 -0.28107 0.64954" mass="0.00633" diaginertia="1.14024e-06 1.12462e-06 1.08348e-07" />
+                                <joint name="L_index_intermediate_joint" pos="0 0 0" axis="0 0 -1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                                <geom name="L_index_intermediate_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_b59bd0d35a41_mesh_7d8508c65db44e2349f37e8ab4c057d204a40093d4733897ae5b51075b00f5e9" />
+                                <geom name="L_index_intermediate_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_b59bd0d35a41_mesh_7d8508c65db44e2349f37e8ab4c057d204a40093d4733897ae5b51075b00f5e9" />
+                              </body>
+                            </body>
+                            <body name="L_middle_proximal" pos="0.00028533 -0.1371 0.01295">
+                              <inertial pos="0.00129668 -0.0119337 -0.00600011" quat="0.418522 0.564073 -0.428291 0.568531" mass="0.01229" diaginertia="2.05876e-06 1.9562e-06 5.46243e-07" />
+                              <joint name="L_middle_proximal_joint" pos="0 0 0" axis="0 0 -1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                              <geom name="L_middle_proximal_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_0785cbffcdf8_mesh_ca2a68fed635eca290b234fbdc649779036ba5bac753addcb7ce6a086ad95949" />
+                              <geom name="L_middle_proximal_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_0785cbffcdf8_mesh_ca2a68fed635eca290b234fbdc649779036ba5bac753addcb7ce6a086ad95949" />
+                              <body name="L_middle_intermediate" pos="-0.0024229 -0.032041 -0.001">
+                                <inertial pos="0.00192095 -0.0207963 -0.00499986" quat="0.278451 0.649973 -0.278451 0.649973" mass="0.00681" diaginertia="1.43878e-06 1.42175e-06 1.17529e-07" />
+                                <joint name="L_middle_intermediate_joint" pos="0 0 0" axis="0 0 -1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                                <geom name="L_middle_intermediate_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_e8aabb290271_mesh_9425aea7ebbf6d1dfb2eb0714fb44dfaea6b6a81c71d6e96c8d3950f636dfa62" />
+                                <geom name="L_middle_intermediate_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_e8aabb290271_mesh_9425aea7ebbf6d1dfb2eb0714fb44dfaea6b6a81c71d6e96c8d3950f636dfa62" />
+                              </body>
+                            </body>
+                            <body name="L_ring_proximal" pos="0.00028533 -0.13691 -0.0062872" quat="0.999657 0.026177 0 0">
+                              <inertial pos="0.00129667 -0.0119337 -0.00600012" quat="0.420498 0.565125 -0.426348 0.567488" mass="0.01229" diaginertia="2.05874e-06 1.95619e-06 5.46218e-07" />
+                              <joint name="L_ring_proximal_joint" pos="0 0 0" axis="0 0 -1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                              <geom name="L_ring_proximal_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_b95362d7534b_mesh_cbb256a70c17e21c995df66807f0755dc136d0312df245112d6d4bfcd29c43a4" />
+                              <geom name="L_ring_proximal_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_b95362d7534b_mesh_cbb256a70c17e21c995df66807f0755dc136d0312df245112d6d4bfcd29c43a4" />
+                              <body name="L_ring_intermediate" pos="-0.0024229 -0.032041 -0.001">
+                                <inertial pos="0.0021753 -0.0195678 -0.005" quat="0.027209 0.516902 -0.508515 0.688102" mass="0.00633" diaginertia="1.18867e-06 1.07245e-06 1.16226e-07" />
+                                <joint name="L_ring_intermediate_joint" pos="0 0 0" axis="0 0 -1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                                <geom name="L_ring_intermediate_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_d38ac3cc5821_mesh_e9145af7a515bce4c1c06d16b5be8900ec3f8375fc8e34d371315ce76f600877" />
+                                <geom name="L_ring_intermediate_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_d38ac3cc5821_mesh_e9145af7a515bce4c1c06d16b5be8900ec3f8375fc8e34d371315ce76f600877" />
+                              </body>
+                            </body>
+                            <body name="L_pinky_proximal" pos="0.00028533 -0.13571 -0.025488" quat="0.99863 0.0523361 0 0">
+                              <inertial pos="0.00129667 -0.0119337 -0.00600011" quat="0.421262 0.565546 -0.425667 0.567013" mass="0.01229" diaginertia="2.05873e-06 1.95619e-06 5.46221e-07" />
+                              <joint name="L_pinky_proximal_joint" pos="0 0 0" axis="0 0 -1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                              <geom name="L_pinky_proximal_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_aa55d469c1dd_mesh_180ab4ac01dab60407d0b33819883eb0ec869e4d4f349f786972135c7114fc0d" />
+                              <geom name="L_pinky_proximal_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_aa55d469c1dd_mesh_180ab4ac01dab60407d0b33819883eb0ec869e4d4f349f786972135c7114fc0d" />
+                              <body name="L_pinky_intermediate" pos="-0.0024229 -0.032041 -0.001">
+                                <inertial pos="0.00247615 -0.0162056 -0.00499414" quat="0.28167 0.648585 -0.28167 0.648585" mass="0.00525" diaginertia="6.6906e-07 6.5812e-07 8.59895e-08" />
+                                <joint name="L_pinky_intermediate_joint" pos="0 0 0" axis="0 0 -1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                                <geom name="L_pinky_intermediate_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_038f6db294b8_mesh_5e64ea976ecf08c46e8cb80a5dd56ee3e8c5f36a0573ab3c69160d9337f941e1" />
+                                <geom name="L_pinky_intermediate_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_038f6db294b8_mesh_5e64ea976ecf08c46e8cb80a5dd56ee3e8c5f36a0573ab3c69160d9337f941e1" />
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+            <body name="right_shoulder_pitch_link" pos="0.0039563 -0.10021 0.24778" quat="0.990264 -0.139201 1.38722e-05 9.86868e-05">
+              <inertial pos="0 -0.035892 -0.011628" mass="0.718" diaginertia="0.000465864 0.000432842 0.000406394" />
+              <joint name="right_shoulder_pitch_joint" pos="0 0 0" axis="0 1 0" range="-3.08919978142 2.67039990425" damping="0" frictionloss="0" armature="0.003609725" />
+              <geom name="right_shoulder_pitch_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_c1ae0aaad569_mesh_24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02" />
+              <geom name="right_shoulder_pitch_link_collision_0" size="0.03 0.025" pos="0 -0.04 -0.01" quat="0.707107 0 0.707107 0" type="capsule" rgba="0.7 0.7 0.7 1" />
+              <body name="right_shoulder_roll_link" pos="0 -0.038 -0.013831" quat="0.990268 0.139172 0 0">
+                <inertial pos="-0.000227 -0.00727 -0.063243" mass="0.643" diaginertia="0.000691311 0.000618011 0.000388977" />
+                <joint name="right_shoulder_roll_joint" pos="0 0 0" axis="1 0 0" range="-2.25149965286 1.58819997311" damping="0" frictionloss="0" armature="0.003609725" />
+                <geom name="right_shoulder_roll_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_e17f7538b395_mesh_962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81" />
+                <geom name="right_shoulder_roll_link_collision_0" size="0.03 0.015" pos="-0.004 -0.006 -0.053" type="capsule" rgba="0.7 0.7 0.7 1" />
+                <body name="right_shoulder_yaw_link" pos="0 -0.00624 -0.1032">
+                  <inertial pos="0.010773 0.002949 -0.072009" mass="0.734" diaginertia="0.00106187 0.00103217 0.000400661" />
+                  <joint name="right_shoulder_yaw_joint" pos="0 0 0" axis="0 0 1" range="-2.61800003052 2.61800003052" damping="0" frictionloss="0" armature="0.003609725" />
+                  <geom name="right_shoulder_yaw_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_5880edfc1a60_mesh_a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5" />
+                  <geom name="right_shoulder_yaw_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_5880edfc1a60_mesh_a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5" />
+                  <body name="right_elbow_link" pos="0.015783 0 -0.080518">
+                    <inertial pos="0.064956 -0.004454 -0.010062" mass="0.6" diaginertia="0.000443035 0.000421612 0.000259353" />
+                    <joint name="right_elbow_joint" pos="0 0 0" axis="0 1 0" range="-1.04719984531 2.09439969063" damping="0" frictionloss="0" armature="0.003609725" />
+                    <geom name="right_elbow_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_632a6cc12ab4_mesh_1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab" />
+                    <geom name="right_elbow_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_632a6cc12ab4_mesh_1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab" />
+                    <body name="right_wrist_roll_link" pos="0.1 -0.00188791 -0.01">
+                      <inertial pos="0.0171394 -0.000537591 4.8864e-07" mass="0.085445" diaginertia="5.48211e-05 4.96646e-05 3.57798e-05" />
+                      <joint name="right_wrist_roll_joint" pos="0 0 0" axis="1 0 0" range="-1.97221982479 1.97221982479" damping="0" frictionloss="0" armature="0.003609725" />
+                      <geom name="right_wrist_roll_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_98b4b839843b_mesh_a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f" />
+                      <geom name="right_wrist_roll_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_98b4b839843b_mesh_a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f" />
+                      <body name="right_wrist_pitch_link" pos="0.038 0 0">
+                        <inertial pos="0.0229999 0.00111685 -0.00111658" mass="0.48405" diaginertia="0.000430353 0.000429873 0.000164648" />
+                        <joint name="right_wrist_pitch_joint" pos="0 0 0" axis="0 1 0" range="-1.6144298315 1.6144298315" damping="0" frictionloss="0" armature="0.00425" />
+                        <geom name="right_wrist_pitch_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_01b8d29e7521_mesh_d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477" />
+                        <geom name="right_wrist_pitch_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_01b8d29e7521_mesh_d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477" />
+                        <body name="right_wrist_yaw_link" pos="0.046 0 0">
+                          <inertial pos="0.0220038 -0.000494851 0.000538611" mass="0.0845765" diaginertia="5.97564e-05 5.09807e-05 3.75684e-05" />
+                          <joint name="right_wrist_yaw_joint" pos="0 0 0" axis="0 0 1" range="-1.6144298315 1.6144298315" damping="0" frictionloss="0" armature="0.00425" />
+                          <geom name="right_wrist_yaw_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.7 0.7 0.7 1" mesh="robot_d42fdc2a16d4_mesh_bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6" />
+                          <geom name="right_wrist_yaw_link_collision_0" type="mesh" rgba="0.7 0.7 0.7 1" mesh="robot_d42fdc2a16d4_mesh_bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6" />
+                          <body name="R_hand_base_link" pos="0.0415 0 0" quat="-1.4503e-10 0.707107 -0.707107 1.4503e-10">
+                            <inertial pos="-0.00252515 -0.0660468 0.00196005" quat="0.710582 0.703018 -0.0178277 0.0228483" mass="0.38756" diaginertia="0.000598657 0.000500485 0.000184613" />
+                            <geom name="R_hand_base_link_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_918bfc5970f5_mesh_b4d84504242a99fa915c4ed5195ce4724c67cb94d9217cd4c254cfb5937ecf5c" />
+                            <geom name="R_hand_base_link_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_918bfc5970f5_mesh_b4d84504242a99fa915c4ed5195ce4724c67cb94d9217cd4c254cfb5937ecf5c" />
+                            <body name="R_thumb_proximal_base" pos="-0.01696 -0.0691 -0.02045" quat="-0.499998 -0.5 0.5 -0.500002">
+                              <inertial pos="-0.0048064 0.000938205 -0.00757" quat="0.543812 0.662765 0.390926 0.334944" mass="0.00483" diaginertia="2.12995e-07 1.70477e-07 1.23818e-07" />
+                              <joint name="R_thumb_proximal_yaw_joint" pos="0 0 0" axis="0 0 -1" range="-0.0999999940395 1.29999983311" armature="0.01" damping="0" frictionloss="0" />
+                              <geom name="R_thumb_proximal_base_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_aa0af438ebc8_mesh_b49b6463f801f0402bac9c65bb989c4097f6d2c1fa1597ba560aedd640561778" />
+                              <geom name="R_thumb_proximal_base_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_aa0af438ebc8_mesh_b49b6463f801f0402bac9c65bb989c4097f6d2c1fa1597ba560aedd640561778" />
+                              <body name="R_thumb_proximal" pos="-0.0088099 0.010892 -0.00925" quat="0.0996843 0.0996847 0.700046 0.700044">
+                                <inertial pos="0.0219324 0.0127847 -0.00803857" quat="-0.246276 0.66229 0.247625 0.662874" mass="0.05759" diaginertia="1.70013e-05 1.42937e-05 5.29607e-06" />
+                                <joint name="R_thumb_proximal_pitch_joint" pos="0 0 0" axis="0 0 1" range="-0.0999999940395 0.600000023842" armature="0.01" damping="0" frictionloss="0" />
+                                <geom name="R_thumb_proximal_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_ef1332df8e4f_mesh_347212bdb22d80fb364dd889de934d6fbb935e38d1f24c682caed84f7b6ea8cb" />
+                                <geom name="R_thumb_proximal_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_ef1332df8e4f_mesh_347212bdb22d80fb364dd889de934d6fbb935e38d1f24c682caed84f7b6ea8cb" />
+                                <body name="R_thumb_intermediate" pos="0.04407 0.034553 -0.0008">
+                                  <inertial pos="0.00955385 -0.00162787 -0.00720001" quat="0.617732 0.344037 -0.617787 0.344071" mass="0.00985" diaginertia="1.28966e-06 1.22915e-06 5.82719e-07" />
+                                  <joint name="R_thumb_intermediate_joint" pos="0 0 0" axis="0 0 1" range="0 0.799999952316" armature="0.01" damping="0" frictionloss="0" />
+                                  <geom name="R_thumb_intermediate_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_e7a4655466b2_mesh_c157dfe5b666efb1c3d51342e56f5caad2fc350930ac21ee1e02d956c1034ca3" />
+                                  <geom name="R_thumb_intermediate_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_e7a4655466b2_mesh_c157dfe5b666efb1c3d51342e56f5caad2fc350930ac21ee1e02d956c1034ca3" />
+                                  <body name="R_thumb_distal" pos="0.020248 0.010156 -0.0012">
+                                    <inertial pos="0.00928876 0.00495298 -0.00600329" quat="0.63979 0.297117 -0.640954 0.302602" mass="0.00552" diaginertia="3.37471e-07 3.27117e-07 1.19552e-07" />
+                                    <joint name="R_thumb_distal_joint" pos="0 0 0" axis="0 0 1" range="0 1.20000004768" armature="0.01" damping="0" frictionloss="0" />
+                                    <geom name="R_thumb_distal_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_5a7882f78d94_mesh_564aa8c3d2ff0e51b75736a8b01b4c309c7098582a424ea1391ccb75125519d8" />
+                                    <geom name="R_thumb_distal_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_5a7882f78d94_mesh_564aa8c3d2ff0e51b75736a8b01b4c309c7098582a424ea1391ccb75125519d8" />
+                                  </body>
+                                </body>
+                              </body>
+                            </body>
+                            <body name="R_index_proximal" pos="0.00028533 -0.13653 -0.032268" quat="0.0174454 -0.999848 0 0">
+                              <inertial pos="0.00122556 0.0119412 -0.00600013" quat="0.516724 0.482608 -0.515682 0.483898" mass="0.01229" diaginertia="2.05873e-06 1.9562e-06 5.46223e-07" />
+                              <joint name="R_index_proximal_joint" pos="0 0 0" axis="0 0 1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                              <geom name="R_index_proximal_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_463b2faa353d_mesh_09c120f7fb7761aa97d89240cd8cb8e30c40ee60093cbb8b1c2e13a68a8e3845" />
+                              <geom name="R_index_proximal_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_463b2faa353d_mesh_09c120f7fb7761aa97d89240cd8cb8e30c40ee60093cbb8b1c2e13a68a8e3845" />
+                              <body name="R_index_intermediate" pos="-0.0026138 0.032026 -0.001">
+                                <inertial pos="0.00196971 0.0195894 -0.005" quat="0.467329 0.53075 -0.467203 0.530688" mass="0.00633" diaginertia="1.14024e-06 1.12462e-06 1.08348e-07" />
+                                <joint name="R_index_intermediate_joint" pos="0 0 0" axis="0 0 1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                                <geom name="R_index_intermediate_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_76cb97257562_mesh_6942ada1189cdf442124c6b8935f3e3a3ae310092a3a1414fdeb0bd6d23578bb" />
+                                <geom name="R_index_intermediate_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_76cb97257562_mesh_6942ada1189cdf442124c6b8935f3e3a3ae310092a3a1414fdeb0bd6d23578bb" />
+                              </body>
+                            </body>
+                            <body name="R_middle_proximal" pos="0.00028533 -0.1371 -0.01295" quat="3.67329e-06 1 0 0">
+                              <inertial pos="0.0012967 0.0119337 -0.00600015" quat="0.517459 0.479774 -0.517818 0.483651" mass="0.01229" diaginertia="2.05874e-06 1.95622e-06 5.46242e-07" />
+                              <joint name="R_middle_proximal_joint" pos="0 0 0" axis="0 0 1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                              <geom name="R_middle_proximal_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_ec4c727c0f42_mesh_36fc62c609800ce6d4521ae6f3c4c9b8a732be28654f32f04893696c17e6930c" />
+                              <geom name="R_middle_proximal_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_ec4c727c0f42_mesh_36fc62c609800ce6d4521ae6f3c4c9b8a732be28654f32f04893696c17e6930c" />
+                              <body name="R_middle_intermediate" pos="-0.0024229 0.032041 -0.001">
+                                <inertial pos="0.00192096 0.0207964 -0.00499997" quat="0.468592 0.529549 -0.468592 0.529549" mass="0.00681" diaginertia="1.43878e-06 1.42175e-06 1.17529e-07" />
+                                <joint name="R_middle_intermediate_joint" pos="0 0 0" axis="0 0 1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                                <geom name="R_middle_intermediate_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_23292444f3d1_mesh_9711fac7df0c09a372e1529f74b9d506d37abf3ebc3241d976ad45e5ee7e2d69" />
+                                <geom name="R_middle_intermediate_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_23292444f3d1_mesh_9711fac7df0c09a372e1529f74b9d506d37abf3ebc3241d976ad45e5ee7e2d69" />
+                              </body>
+                            </body>
+                            <body name="R_ring_proximal" pos="0.00028533 -0.13691 0.0062872" quat="0.0261933 0.999657 0 0">
+                              <inertial pos="0.00129678 0.0119335 -0.00600011" quat="0.517945 0.480819 -0.517337 0.482606" mass="0.01229" diaginertia="2.05873e-06 1.95619e-06 5.46217e-07" />
+                              <joint name="R_ring_proximal_joint" pos="0 0 0" axis="0 0 1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                              <geom name="R_ring_proximal_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_0d5db68eaee4_mesh_46619bd6a887615d7dfe850d39a6f5d8f8c5ecfa9429c567338f3a659a5d4d75" />
+                              <geom name="R_ring_proximal_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_0d5db68eaee4_mesh_46619bd6a887615d7dfe850d39a6f5d8f8c5ecfa9429c567338f3a659a5d4d75" />
+                              <body name="R_ring_intermediate" pos="-0.0024229 0.032041 -0.001">
+                                <inertial pos="0.00217532 0.0195674 -0.00500002" quat="0.497801 0.515414 -0.44139 0.540109" mass="0.00633" diaginertia="1.14024e-06 1.12462e-06 1.0835e-07" />
+                                <joint name="R_ring_intermediate_joint" pos="0 0 0" axis="0 0 1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                                <geom name="R_ring_intermediate_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_4e46fc6e2689_mesh_a517debff6b924c22ae0f87dbb6aac199a1f130c7fef353a7d659e365f30b1f4" />
+                                <geom name="R_ring_intermediate_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_4e46fc6e2689_mesh_a517debff6b924c22ae0f87dbb6aac199a1f130c7fef353a7d659e365f30b1f4" />
+                              </body>
+                            </body>
+                            <body name="R_pinky_proximal" pos="0.00028533 -0.13571 0.025488" quat="0.0523224 0.99863 0 0">
+                              <inertial pos="0.00129677 0.0119335 -0.00600011" quat="0.518288 0.481311 -0.516995 0.482113" mass="0.01229" diaginertia="2.05873e-06 1.95619e-06 5.4622e-07" />
+                              <joint name="R_pinky_proximal_joint" pos="0 0 0" axis="0 0 1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                              <geom name="R_pinky_proximal_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_84b9e2882431_mesh_ed0a29d2376e8874f724bc2c20384eeec93d8268e59bb8c45628335f7ab6742e" />
+                              <geom name="R_pinky_proximal_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_84b9e2882431_mesh_ed0a29d2376e8874f724bc2c20384eeec93d8268e59bb8c45628335f7ab6742e" />
+                              <body name="R_pinky_intermediate" pos="-0.0024229 0.032041 -0.001">
+                                <inertial pos="0.00247476 0.0162027 -0.00500332" quat="0.471121 0.5273 -0.471121 0.5273" mass="0.00525" diaginertia="6.6906e-07 6.5812e-07 8.59895e-08" />
+                                <joint name="R_pinky_intermediate_joint" pos="0 0 0" axis="0 0 1" range="0 1.69999992847" armature="0.01" damping="0" frictionloss="0" />
+                                <geom name="R_pinky_intermediate_visual_0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="1 1 1 1" mesh="robot_90efddf9ccea_mesh_1aa3fb46f689251ee38f5262b71364c680f70d1ad1dd9c6f1cae8c098b0e8422" />
+                                <geom name="R_pinky_intermediate_collision_0" type="mesh" rgba="1 1 1 1" mesh="robot_90efddf9ccea_mesh_1aa3fb46f689251ee38f5262b71364c680f70d1ad1dd9c6f1cae8c098b0e8422" />
+                              </body>
+                            </body>
+                          </body>
+                        </body>
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="imu_in_pelvis" pos="0.04525 0 -0.08339">
+        <inertial pos="0 0 0" mass="0.001" diaginertia="1e-07 1e-07 1e-07" />
+      </body>
+    </body>
+    <body name="object0_object" pos="1.13139526995 -0.676813380252 0.0615051887463" quat="-0.630642533302 -0.619938373566 -0.343304187059 -0.316399514675">
+      <inertial pos="0.0222519 0.186117 -0.0351572" quat="0.707107 0.707107 0 0" mass="0.3" diaginertia="0.00656555 0.00652548 0.00490762" />
+      <joint name="object0_object0_free" type="free" />
+      <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.55 0.65 0.75 1" mesh="object0_d9af51163001_mesh_91d6775b482de5b7d5e7fa8006846a0e41073207d17843d24b439228545d692c" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_4289055a23a3_mesh_74fd67b6087a8ac152d1680b14a1809985a6335480b83ff89da65a5eac6f1fd6" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_06fe400168b0_mesh_f9e76065462ebfa67283e321f00714cf040f53a8f54a4cd5807d70446a33267d" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_3b43771c3f83_mesh_9ca76ffabc6d0d6b3318492fc77889c1b623c52926afdf4106b7a6d726f47c8c" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_824fe42d45e0_mesh_bccefcfb042a53c94ff4d6fc11cc36289b6464b1579c943f5f8cfb9b6ca9bffd" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_1c203d05931e_mesh_3c08ac59727103f2c95f2a3466933c6680b238abf344f56d4de8f139cc9a90ac" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_563ae5e3a78d_mesh_aaf7a6014e76cb977507323ffcf16239bf7504d26ce98cc415500b2e79d1659c" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_17d469908e75_mesh_3bcb0eb3f1df26399a00228fdedc87e3810103227476e63fd524283955bfd20d" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_32e7556f0952_mesh_963c1bcc66ef962fc9f54e3c3ee11d4bc42b0c0b400c5e6dba52682dfbc9657b" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_54b5cae109cd_mesh_bab13f76657dfdfea61477c98349a73c386d7ad8233eceeddb0c3307f4be19d9" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_d7ac9514692e_mesh_4cb8bc416fe3c7aa252a806d3df3f673f561598f69dfd1e737ccb283e2b28eb4" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_0758b32b07ad_mesh_52be529dd224e3cecc9f228148381057de9f226a26751860fc1a00ee348e605b" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_4d299c9d50dd_mesh_7c3202538e2cd66a321be8d63c11b6c0e930fdd4973796c4a5a3e302c055b1fb" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_639d03c006b1_mesh_64a04cd634b77126aa913740ceb31eb81bbe79ebe9eb183b4cc60432b28304f5" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_95cd01ac8727_mesh_301b0e4e9ad23bf8dde07a08826c83e42af1da807c2090df3d8ce959993b0881" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_9b8670796d87_mesh_8ac0b9df099faf5fbd82cda2c12871db49a707d5d04a71af52206c4f1d736cf3" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_9dfc3aac2f56_mesh_04b3192669616e811f95947555323a86f9f0ddc64e8d7e12c29ad31d6c7c4b76" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_bf216e7add9b_mesh_dfce4e23849eb71a343b3dd832c98c553c702e2fd49dcbe452cdc4db9a50c4ce" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_4e9b6c5cd5c9_mesh_89190745d63abe17c9958726eda3fe432be12be787d0cac400d2c04ee105a608" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_11c38efe5f25_mesh_6fd0a67157d6e404901c708bc8364d433cbd7b5e5541e6a7fc00d14d2026e228" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_41cd0343da0e_mesh_672ad1defb0b531ff1d02971513c29def3409a92f560913e33e52e48b5c70032" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_95203a19d6f6_mesh_ca4a52b5af9c354c24666eb63d980f4155594343394ca5d53e4114f235c809b6" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_fa2ddbd0a8c0_mesh_8c276def195f39106e3fa60b212077ac3938b59e18822444b81d7ba6b6a8f070" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_35aac6803bdc_mesh_8c7f478e21eb928f2ec82b6b471550dbea246cb18771161c30902f850b460e9c" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_c5383a7e4a41_mesh_618d7c9f0d548002bc42b4fabad5a3b9944c74b226fe5c51fb57eed1557c754c" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_41ea75ee3c44_mesh_a31b04027ec6d02252897e56191717cec90610a8c82f860c9309ea1fe9ed1366" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_8bac70530e2c_mesh_7b24d35acfd060a3a84aee2f643d846f291320f53db54906739853f08974ddb1" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_0b9aef111712_mesh_dcc56b431f351b69fcb703084cfdeaa790af93b54b107637d9ab7f1df0d93afe" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_97b8629b2d22_mesh_9e7a47c856f3c603d08be98e105acd2a15af4170ad645be7d613401aa361d73d" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_dc1802699112_mesh_4a43048381f075e85315ce6cc75259e4f47d05dc5082dc1054a01c597e48642a" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_e42f6f110f6a_mesh_065d7d6509730b5e9f69ac306bcce306284058a7e91786b90efbedb4c42d3c47" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_f75cfb525f26_mesh_995fe9f94f85bd7c94b7cd5a3b4e1937ac1a1b34a23efd46b8d45d27851a8498" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_fe20e54f312e_mesh_2a0ad7639bef113325f7c3e9980896a4802824bc3d09974758b6ec72ab5547bd" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_8e79510da245_mesh_b7f566dd3253d10948f206e658cf9b477c6839dc404ddf145548d04fad292c61" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_55886780d93a_mesh_9dc57f9d958da87288dd96bbe3f741f96c6d1604c9d648690df9cd7affb98760" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_a9cd84f5d33e_mesh_eaa88ea944715e2c2804bc7deadfde76feb865d423c5821c867f74e538ef7fa3" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_43038d775c6c_mesh_50e87807dd4026d7d33c1a66482e8777e56a3bd1ac25058d53be884c2c861956" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_b92052aae403_mesh_ade5c36db043fb420ec7a68ddf31d325d193fda8783e5c249f2b9a1a260875d6" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_378ec654ad3f_mesh_17c0e7a8e9520c5fc036f25a5cc962cfd9e06ff80894a9f5260c91d69e90a241" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_093331acf5eb_mesh_0349036a57e98868d4afacc7c1fc46a6584cd2468888676990bcb0232336a4f9" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_a93b795be793_mesh_d6ab676827b8c4bcf4638650133e03fb3bfd634f9c7f5f75a3ef7606e391c224" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_fab899d5e5b7_mesh_038f0b900e3573738747b6e7874b6bf5cc5314992a4cf187c31f99c1370821b4" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_f8a6c0cc2850_mesh_dc22b9634a7769ea0cf89e6a65498366bd4f37687f0c24e401c431a4e7e42c3d" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_38728b7dd649_mesh_84320cd5b77f47af5ac0d2fcd203c6f9c4bf97c0f5739c767c89ee93c747996d" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_3e180b3157ab_mesh_f9c57ca22bd9e20bec1adba1bda03a700b4fa60d00dd6f9e96fa2094f101612b" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_e6b9a1f075b8_mesh_23b863d41e02ce324e285f0dca773cc5846b2c66f57e5028863989e50bce4852" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_f87a9602cead_mesh_fc8a30b1a15c0c9992b37f12daf27ea0c86e3b1d9d0d0c01af1f676245f7aa37" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_5e29b6356ad3_mesh_8cb2450c3771e7c6952fd614d9d29ce80c6e86d04025390ed1184434c9c65f84" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_3f437a33f1c0_mesh_dae3186ff4378825cf94b6300e18afd97c776b34001033ab6cfda8a3f1585173" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_664879af1b0e_mesh_8b013df29ad102eeb51feec5b1b94776f07b6b4f8ab2e7dc653f374fd4659ce3" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_1125816409f2_mesh_97ca0dba0b5e35e5a72140427133472764753300ece1ccb4be22ff35099d6084" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_7ea7febd2c57_mesh_19eb340d2f930a7572ad8a7013487750353417073294949a7871d870675c2244" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_62c20da121c5_mesh_4ef999a6afc9fe102777a607feb1f3ffb1a93ab9588eceaa7657d64ca2be0dc0" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_7d746b0b1ec6_mesh_515fe348a55dc0db6c6ebd36fde2fc56145e610350987503a878985b42fc7890" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_469ec7db0df8_mesh_da7d07fa935491c9415a3e7dd44da472bf993da89e2f83e4b641c71b17881251" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_5bd313f7615e_mesh_1d1f207d36f517298bc6184d3b852da01b520da261480fd03f3040cfd7be6d78" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_7bc1a29e2780_mesh_e0a434435c44427a7703df6b49a4834ab223042b55299000f508aace929f9390" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_df0e8a65b37e_mesh_aaa538613b48679550cf7bb6c363dbb02988c70e0ae801a62fc1e42da387100b" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_341ae8237c5b_mesh_8359ae76d484e911b0ffaf3d349ad15a762f24179a2ff352acdf33823445f918" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_0ddf18a82ded_mesh_30060d4afb0cec2bbbafa6b3d788fc8f701c2e4c7943215c7367c27eeb18059d" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_9dd6dd2801cd_mesh_b7eb522e0b6d056db92d2d9414566eb10441e6f6b0f3ba88ff3f6dfa59cdff79" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_cb317c536714_mesh_09ff999f00f3b52ff9ab21b9162f2468d3a6528399b3b3b482a9407549ca6797" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_25bd4ab2de3e_mesh_fc06e89b2a5903c5e59422163b4ec017e7564d5ccf293cff5acdb7c674f5433a" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_d48955cad613_mesh_ba5f92ced22ccf68a5ec122f276b0076ff856f73adcfb7171651203a98ce4d84" condim="4" />
+      <geom type="mesh" rgba="0.55 0.65 0.75 1" mesh="object0_7934823d3785_mesh_9998b423e9a8c1ed38c06995db7aed8c695411fe3beb5ff0ea9392d7fff96533" condim="4" />
+    </body>
+  </worldbody>
+  <actuator>
+    <general name="left_hip_pitch_joint" joint="left_hip_pitch_joint" gainprm="40.17923847137318" biastype="affine" biasprm="0 -40.1792384714 -2.55788976503" forcelimited="true" forcerange="-88 88" />
+    <general name="right_hip_pitch_joint" joint="right_hip_pitch_joint" gainprm="40.17923847137318" biastype="affine" biasprm="0 -40.1792384714 -2.55788976503" forcelimited="true" forcerange="-88 88" />
+    <general name="waist_yaw_joint" joint="waist_yaw_joint" gainprm="40.17923847137318" biastype="affine" biasprm="0 -40.1792384714 -3.83683464754" forcelimited="true" forcerange="-88 88" />
+    <general name="left_hip_roll_joint" joint="left_hip_roll_joint" gainprm="99.09842777666113" biastype="affine" biasprm="0 -99.0984277767 -6.3088018535" forcelimited="true" forcerange="-139 139" />
+    <general name="right_hip_roll_joint" joint="right_hip_roll_joint" gainprm="99.09842777666113" biastype="affine" biasprm="0 -99.0984277767 -6.3088018535" forcelimited="true" forcerange="-139 139" />
+    <general name="waist_roll_joint" joint="waist_roll_joint" gainprm="28.50124619574858" biastype="affine" biasprm="0 -28.5012461957 -2.72166852988" forcelimited="true" forcerange="-50 50" />
+    <general name="left_hip_yaw_joint" joint="left_hip_yaw_joint" gainprm="40.17923847137318" biastype="affine" biasprm="0 -40.1792384714 -2.55788976503" forcelimited="true" forcerange="-88 88" />
+    <general name="right_hip_yaw_joint" joint="right_hip_yaw_joint" gainprm="40.17923847137318" biastype="affine" biasprm="0 -40.1792384714 -2.55788976503" forcelimited="true" forcerange="-88 88" />
+    <general name="waist_pitch_joint" joint="waist_pitch_joint" gainprm="28.50124619574858" biastype="affine" biasprm="0 -28.5012461957 -2.72166852988" forcelimited="true" forcerange="-50 50" />
+    <general name="left_knee_joint" joint="left_knee_joint" gainprm="99.09842777666113" biastype="affine" biasprm="0 -99.0984277767 -6.3088018535" forcelimited="true" forcerange="-139 139" />
+    <general name="right_knee_joint" joint="right_knee_joint" gainprm="99.09842777666113" biastype="affine" biasprm="0 -99.0984277767 -6.3088018535" forcelimited="true" forcerange="-139 139" />
+    <general name="left_shoulder_pitch_joint" joint="left_shoulder_pitch_joint" gainprm="14.25062309787429" biastype="affine" biasprm="0 -14.2506230979 -0.907222843292" forcelimited="true" forcerange="-25 25" />
+    <general name="right_shoulder_pitch_joint" joint="right_shoulder_pitch_joint" gainprm="14.25062309787429" biastype="affine" biasprm="0 -14.2506230979 -0.907222843292" forcelimited="true" forcerange="-25 25" />
+    <general name="left_ankle_pitch_joint" joint="left_ankle_pitch_joint" gainprm="28.50124619574858" biastype="affine" biasprm="0 -28.5012461957 -1.81444568658" forcelimited="true" forcerange="-50 50" />
+    <general name="right_ankle_pitch_joint" joint="right_ankle_pitch_joint" gainprm="28.50124619574858" biastype="affine" biasprm="0 -28.5012461957 -1.81444568658" forcelimited="true" forcerange="-50 50" />
+    <general name="left_shoulder_roll_joint" joint="left_shoulder_roll_joint" gainprm="14.25062309787429" biastype="affine" biasprm="0 -14.2506230979 -0.907222843292" forcelimited="true" forcerange="-25 25" />
+    <general name="right_shoulder_roll_joint" joint="right_shoulder_roll_joint" gainprm="14.25062309787429" biastype="affine" biasprm="0 -14.2506230979 -0.907222843292" forcelimited="true" forcerange="-25 25" />
+    <general name="left_ankle_roll_joint" joint="left_ankle_roll_joint" gainprm="28.50124619574858" biastype="affine" biasprm="0 -28.5012461957 -1.81444568658" forcelimited="true" forcerange="-50 50" />
+    <general name="right_ankle_roll_joint" joint="right_ankle_roll_joint" gainprm="28.50124619574858" biastype="affine" biasprm="0 -28.5012461957 -1.81444568658" forcelimited="true" forcerange="-50 50" />
+    <general name="left_shoulder_yaw_joint" joint="left_shoulder_yaw_joint" gainprm="14.25062309787429" biastype="affine" biasprm="0 -14.2506230979 -0.907222843292" forcelimited="true" forcerange="-25 25" />
+    <general name="right_shoulder_yaw_joint" joint="right_shoulder_yaw_joint" gainprm="14.25062309787429" biastype="affine" biasprm="0 -14.2506230979 -0.907222843292" forcelimited="true" forcerange="-25 25" />
+    <general name="left_elbow_joint" joint="left_elbow_joint" gainprm="14.25062309787429" biastype="affine" biasprm="0 -14.2506230979 -0.907222843292" forcelimited="true" forcerange="-25 25" />
+    <general name="right_elbow_joint" joint="right_elbow_joint" gainprm="14.25062309787429" biastype="affine" biasprm="0 -14.2506230979 -0.907222843292" forcelimited="true" forcerange="-25 25" />
+    <general name="left_wrist_roll_joint" joint="left_wrist_roll_joint" gainprm="14.25062309787429" biastype="affine" biasprm="0 -14.2506230979 -0.907222843292" forcelimited="true" forcerange="-25 25" />
+    <general name="right_wrist_roll_joint" joint="right_wrist_roll_joint" gainprm="14.25062309787429" biastype="affine" biasprm="0 -14.2506230979 -0.907222843292" forcelimited="true" forcerange="-25 25" />
+    <general name="left_wrist_pitch_joint" joint="left_wrist_pitch_joint" gainprm="16.77832748089279" biastype="affine" biasprm="0 -16.7783274809 -1.06814150219" forcelimited="true" forcerange="-5 5" />
+    <general name="right_wrist_pitch_joint" joint="right_wrist_pitch_joint" gainprm="16.77832748089279" biastype="affine" biasprm="0 -16.7783274809 -1.06814150219" forcelimited="true" forcerange="-5 5" />
+    <general name="left_wrist_yaw_joint" joint="left_wrist_yaw_joint" gainprm="16.77832748089279" biastype="affine" biasprm="0 -16.7783274809 -1.06814150219" forcelimited="true" forcerange="-5 5" />
+    <general name="right_wrist_yaw_joint" joint="right_wrist_yaw_joint" gainprm="16.77832748089279" biastype="affine" biasprm="0 -16.7783274809 -1.06814150219" forcelimited="true" forcerange="-5 5" />
+    <general name="L_index_proximal_joint" joint="L_index_proximal_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="L_middle_proximal_joint" joint="L_middle_proximal_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="L_pinky_proximal_joint" joint="L_pinky_proximal_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="L_ring_proximal_joint" joint="L_ring_proximal_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="L_thumb_proximal_yaw_joint" joint="L_thumb_proximal_yaw_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="R_index_proximal_joint" joint="R_index_proximal_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="R_middle_proximal_joint" joint="R_middle_proximal_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="R_pinky_proximal_joint" joint="R_pinky_proximal_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="R_ring_proximal_joint" joint="R_ring_proximal_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="R_thumb_proximal_yaw_joint" joint="R_thumb_proximal_yaw_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="L_index_intermediate_joint" joint="L_index_intermediate_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="L_middle_intermediate_joint" joint="L_middle_intermediate_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="L_pinky_intermediate_joint" joint="L_pinky_intermediate_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="L_ring_intermediate_joint" joint="L_ring_intermediate_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="L_thumb_proximal_pitch_joint" joint="L_thumb_proximal_pitch_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="R_index_intermediate_joint" joint="R_index_intermediate_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="R_middle_intermediate_joint" joint="R_middle_intermediate_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="R_pinky_intermediate_joint" joint="R_pinky_intermediate_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="R_ring_intermediate_joint" joint="R_ring_intermediate_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="R_thumb_proximal_pitch_joint" joint="R_thumb_proximal_pitch_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="L_thumb_intermediate_joint" joint="L_thumb_intermediate_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="R_thumb_intermediate_joint" joint="R_thumb_intermediate_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="L_thumb_distal_joint" joint="L_thumb_distal_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+    <general name="R_thumb_distal_joint" joint="R_thumb_distal_joint" gainprm="20.0" biastype="affine" biasprm="0 -20 -1" forcelimited="true" forcerange="-2 2" />
+  </actuator>
+  <contact />
+<custom><numeric name="q0" data="-0.312 -0.312 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.669 0.669 0.2 0.2 -0.363 -0.363 0.2 -0.2 0.0 0.0 0.0 0.0 0.6 0.6 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0" /><numeric name="alpha" data="0.5475464652142303 0.5475464652142303 0.5475464652142303 0.3506614663788243 0.3506614663788243 0.43857731392336724 0.5475464652142303 0.5475464652142303 0.43857731392336724 0.3506614663788243 0.3506614663788243 0.43857731392336724 0.43857731392336724 0.43857731392336724 0.43857731392336724 0.43857731392336724 0.43857731392336724 0.43857731392336724 0.43857731392336724 0.43857731392336724 0.43857731392336724 0.43857731392336724 0.43857731392336724 0.43857731392336724 0.43857731392336724 0.07450087032950714 0.07450087032950714 0.07450087032950714 0.07450087032950714 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25 0.25" /><numeric name="speed_limit" data="32.0 32.0 32.0 20.0 20.0 37.0 32.0 32.0 37.0 20.0 20.0 37.0 37.0 37.0 37.0 37.0 37.0 37.0 37.0 37.0 37.0 37.0 37.0 37.0 37.0 22.0 22.0 22.0 22.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0 5.0" /><numeric name="soft_range" data="-2.2601747512817383 2.6092748641967773 -2.2601747512817383 2.6092748641967773 -2.3561999797821045 2.3561999797821045 -0.34906482696533203 2.792564630508423 -2.792564630508423 0.34906482696533203 -0.4679999053478241 0.4679999053478241 -2.481839895248413 2.481839895248413 -2.481839895248413 2.481839895248413 -0.4679999053478241 0.4679999053478241 0.061086416244506836 2.7314465045928955 0.061086416244506836 2.7314465045928955 -2.8012197017669678 2.3824198246002197 -2.8012197017669678 2.3824198246002197 -0.8028564453125 0.4537864029407501 -0.8028564453125 0.4537864029407501 -1.3962149620056152 2.0595147609710693 -2.0595147609710693 1.3962149620056152 -0.23561996221542358 0.23561996221542358 -0.23561996221542358 0.23561996221542358 -2.3561999797821045 2.3561999797821045 -2.3561999797821045 2.3561999797821045 -0.8901198506355286 1.9373197555541992 -0.8901198506355286 1.9373197555541992 -1.7749978303909302 1.7749978303909302 -1.7749978303909302 1.7749978303909302 -1.4529868364334106 1.4529868364334106 -1.4529868364334106 1.4529868364334106 -1.4529868364334106 1.4529868364334106 -1.4529868364334106 1.4529868364334106 0.08500003814697266 1.6149998903274536 0.08500003814697266 1.6149998903274536 0.08500003814697266 1.6149998903274536 0.08500003814697266 1.6149998903274536 -0.030000030994415283 1.2299997806549072 0.08500003814697266 1.6149998903274536 0.08500003814697266 1.6149998903274536 0.08500003814697266 1.6149998903274536 0.08500003814697266 1.6149998903274536 -0.030000030994415283 1.2299997806549072 0.08500003814697266 1.6149998903274536 0.08500003814697266 1.6149998903274536 0.08500003814697266 1.6149998903274536 0.08500003814697266 1.6149998903274536 -0.0650000274181366 0.565000057220459 0.08500003814697266 1.6149998903274536 0.08500003814697266 1.6149998903274536 0.08500003814697266 1.6149998903274536 0.08500003814697266 1.6149998903274536 -0.0650000274181366 0.565000057220459 0.04000002145767212 0.7599999308586121 0.04000002145767212 0.7599999308586121 0.06000000238418579 1.1400001049041748 0.06000000238418579 1.1400001049041748" /></custom></mujoco>

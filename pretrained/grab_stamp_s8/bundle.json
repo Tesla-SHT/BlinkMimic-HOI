@@ -1,0 +1,1157 @@
+{
+  "schema_version": 3,
+  "contract": {
+    "profile": "g1_inspire_hoi",
+    "action_joint_names": [
+      "left_hip_pitch_joint",
+      "right_hip_pitch_joint",
+      "waist_yaw_joint",
+      "left_hip_roll_joint",
+      "right_hip_roll_joint",
+      "waist_roll_joint",
+      "left_hip_yaw_joint",
+      "right_hip_yaw_joint",
+      "waist_pitch_joint",
+      "left_knee_joint",
+      "right_knee_joint",
+      "left_shoulder_pitch_joint",
+      "right_shoulder_pitch_joint",
+      "left_ankle_pitch_joint",
+      "right_ankle_pitch_joint",
+      "left_shoulder_roll_joint",
+      "right_shoulder_roll_joint",
+      "left_ankle_roll_joint",
+      "right_ankle_roll_joint",
+      "left_shoulder_yaw_joint",
+      "right_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "right_elbow_joint",
+      "left_wrist_roll_joint",
+      "right_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "right_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_wrist_yaw_joint",
+      "L_index_proximal_joint",
+      "L_middle_proximal_joint",
+      "L_pinky_proximal_joint",
+      "L_ring_proximal_joint",
+      "L_thumb_proximal_yaw_joint",
+      "R_index_proximal_joint",
+      "R_middle_proximal_joint",
+      "R_pinky_proximal_joint",
+      "R_ring_proximal_joint",
+      "R_thumb_proximal_yaw_joint",
+      "L_thumb_proximal_pitch_joint",
+      "R_thumb_proximal_pitch_joint"
+    ],
+    "reference_joint_names": [
+      "left_hip_yaw_joint",
+      "right_hip_yaw_joint",
+      "left_hip_roll_joint",
+      "right_hip_roll_joint",
+      "left_hip_pitch_joint",
+      "right_hip_pitch_joint",
+      "left_knee_joint",
+      "right_knee_joint",
+      "left_ankle_pitch_joint",
+      "right_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_ankle_roll_joint",
+      "waist_roll_joint",
+      "waist_pitch_joint",
+      "waist_yaw_joint",
+      "left_shoulder_pitch_joint",
+      "right_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "right_shoulder_roll_joint",
+      "left_shoulder_yaw_joint",
+      "right_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "right_elbow_joint",
+      "left_wrist_roll_joint",
+      "right_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "right_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_wrist_yaw_joint",
+      "L_thumb_proximal_yaw_joint",
+      "L_thumb_proximal_pitch_joint",
+      "L_index_proximal_joint",
+      "L_middle_proximal_joint",
+      "L_ring_proximal_joint",
+      "L_pinky_proximal_joint",
+      "R_thumb_proximal_yaw_joint",
+      "R_thumb_proximal_pitch_joint",
+      "R_index_proximal_joint",
+      "R_middle_proximal_joint",
+      "R_ring_proximal_joint",
+      "R_pinky_proximal_joint"
+    ],
+    "q0": [
+      -0.312,
+      -0.312,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.669,
+      0.669,
+      0.2,
+      0.2,
+      -0.363,
+      -0.363,
+      0.2,
+      -0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.6,
+      0.6,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "alpha": [
+      0.5475464652142303,
+      0.5475464652142303,
+      0.5475464652142303,
+      0.3506614663788243,
+      0.3506614663788243,
+      0.43857731392336724,
+      0.5475464652142303,
+      0.5475464652142303,
+      0.43857731392336724,
+      0.3506614663788243,
+      0.3506614663788243,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.07450087032950714,
+      0.07450087032950714,
+      0.07450087032950714,
+      0.07450087032950714,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "control_dt": 0.02,
+    "physics_dt": 0.005,
+    "motion_frames": 460,
+    "source_motion_sha256": "43714f60a4cf0424be7cfa479d842151611fce2d5a55abd450de448e0d17f05c",
+    "simulation_joint_names": [
+      "left_hip_pitch_joint",
+      "right_hip_pitch_joint",
+      "waist_yaw_joint",
+      "left_hip_roll_joint",
+      "right_hip_roll_joint",
+      "waist_roll_joint",
+      "left_hip_yaw_joint",
+      "right_hip_yaw_joint",
+      "waist_pitch_joint",
+      "left_knee_joint",
+      "right_knee_joint",
+      "left_shoulder_pitch_joint",
+      "right_shoulder_pitch_joint",
+      "left_ankle_pitch_joint",
+      "right_ankle_pitch_joint",
+      "left_shoulder_roll_joint",
+      "right_shoulder_roll_joint",
+      "left_ankle_roll_joint",
+      "right_ankle_roll_joint",
+      "left_shoulder_yaw_joint",
+      "right_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "right_elbow_joint",
+      "left_wrist_roll_joint",
+      "right_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "right_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_wrist_yaw_joint",
+      "L_index_proximal_joint",
+      "L_middle_proximal_joint",
+      "L_pinky_proximal_joint",
+      "L_ring_proximal_joint",
+      "L_thumb_proximal_yaw_joint",
+      "R_index_proximal_joint",
+      "R_middle_proximal_joint",
+      "R_pinky_proximal_joint",
+      "R_ring_proximal_joint",
+      "R_thumb_proximal_yaw_joint",
+      "L_index_intermediate_joint",
+      "L_middle_intermediate_joint",
+      "L_pinky_intermediate_joint",
+      "L_ring_intermediate_joint",
+      "L_thumb_proximal_pitch_joint",
+      "R_index_intermediate_joint",
+      "R_middle_intermediate_joint",
+      "R_pinky_intermediate_joint",
+      "R_ring_intermediate_joint",
+      "R_thumb_proximal_pitch_joint",
+      "L_thumb_intermediate_joint",
+      "R_thumb_intermediate_joint",
+      "L_thumb_distal_joint",
+      "R_thumb_distal_joint"
+    ],
+    "action_config": {
+      "joint_target_velocity_limits": {
+        "left_hip_pitch_joint": 12.0,
+        "right_hip_pitch_joint": 12.0,
+        "waist_yaw_joint": 8.0,
+        "left_hip_roll_joint": 12.0,
+        "right_hip_roll_joint": 12.0,
+        "waist_roll_joint": 8.0,
+        "left_hip_yaw_joint": 12.0,
+        "right_hip_yaw_joint": 12.0,
+        "waist_pitch_joint": 8.0,
+        "left_knee_joint": 12.0,
+        "right_knee_joint": 12.0,
+        "left_ankle_pitch_joint": 12.0,
+        "right_ankle_pitch_joint": 12.0,
+        "left_ankle_roll_joint": 12.0,
+        "right_ankle_roll_joint": 12.0
+      },
+      "joint_target_acceleration_limits": {
+        "left_hip_pitch_joint": 0.0,
+        "right_hip_pitch_joint": 0.0,
+        "waist_yaw_joint": 0.0,
+        "left_hip_roll_joint": 0.0,
+        "right_hip_roll_joint": 0.0,
+        "waist_roll_joint": 0.0,
+        "left_hip_yaw_joint": 0.0,
+        "right_hip_yaw_joint": 0.0,
+        "waist_pitch_joint": 0.0,
+        "left_knee_joint": 0.0,
+        "right_knee_joint": 0.0,
+        "left_ankle_pitch_joint": 0.0,
+        "right_ankle_pitch_joint": 0.0,
+        "left_ankle_roll_joint": 0.0,
+        "right_ankle_roll_joint": 0.0
+      },
+      "joint_target_soft_limit_exclusions": [],
+      "clip_joint_targets_to_joint_limits": false,
+      "enable_gravity_compensation": true,
+      "gravity_compensation_joint_names": [
+        "waist_yaw_joint",
+        "waist_roll_joint",
+        "waist_pitch_joint",
+        "left_shoulder_pitch_joint",
+        "left_shoulder_roll_joint",
+        "left_shoulder_yaw_joint",
+        "left_elbow_joint",
+        "left_wrist_roll_joint",
+        "left_wrist_pitch_joint",
+        "left_wrist_yaw_joint",
+        "right_shoulder_pitch_joint",
+        "right_shoulder_roll_joint",
+        "right_shoulder_yaw_joint",
+        "right_elbow_joint",
+        "right_wrist_roll_joint",
+        "right_wrist_pitch_joint",
+        "right_wrist_yaw_joint"
+      ],
+      "gravity_compensation_body_names": [
+        "L_.*",
+        "R_.*"
+      ],
+      "gravity_compensation_expected_payload_masses": [
+        0.53923,
+        0.53923
+      ],
+      "gravity_compensation_gravity": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "gravity_compensation_scale": 1.0
+    },
+    "mimic_joint_mapping": {
+      "L_thumb_intermediate_joint": [
+        "L_thumb_proximal_pitch_joint",
+        1.6,
+        0.0
+      ],
+      "L_thumb_distal_joint": [
+        "L_thumb_proximal_pitch_joint",
+        2.4,
+        0.0
+      ],
+      "L_index_intermediate_joint": [
+        "L_index_proximal_joint",
+        1.0,
+        0.0
+      ],
+      "L_middle_intermediate_joint": [
+        "L_middle_proximal_joint",
+        1.0,
+        0.0
+      ],
+      "L_ring_intermediate_joint": [
+        "L_ring_proximal_joint",
+        1.0,
+        0.0
+      ],
+      "L_pinky_intermediate_joint": [
+        "L_pinky_proximal_joint",
+        1.0,
+        0.0
+      ],
+      "R_thumb_intermediate_joint": [
+        "R_thumb_proximal_pitch_joint",
+        1.6,
+        0.0
+      ],
+      "R_thumb_distal_joint": [
+        "R_thumb_proximal_pitch_joint",
+        2.4,
+        0.0
+      ],
+      "R_index_intermediate_joint": [
+        "R_index_proximal_joint",
+        1.0,
+        0.0
+      ],
+      "R_middle_intermediate_joint": [
+        "R_middle_proximal_joint",
+        1.0,
+        0.0
+      ],
+      "R_ring_intermediate_joint": [
+        "R_ring_proximal_joint",
+        1.0,
+        0.0
+      ],
+      "R_pinky_intermediate_joint": [
+        "R_pinky_proximal_joint",
+        1.0,
+        0.0
+      ]
+    },
+    "command_velocity_joint_names": [
+      "left_hip_yaw_joint",
+      "right_hip_yaw_joint",
+      "left_hip_roll_joint",
+      "right_hip_roll_joint",
+      "left_hip_pitch_joint",
+      "right_hip_pitch_joint",
+      "left_knee_joint",
+      "right_knee_joint",
+      "left_ankle_pitch_joint",
+      "right_ankle_pitch_joint",
+      "left_ankle_roll_joint",
+      "right_ankle_roll_joint",
+      "waist_roll_joint",
+      "waist_pitch_joint",
+      "waist_yaw_joint",
+      "left_shoulder_pitch_joint",
+      "right_shoulder_pitch_joint",
+      "left_shoulder_roll_joint",
+      "right_shoulder_roll_joint",
+      "left_shoulder_yaw_joint",
+      "right_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "right_elbow_joint",
+      "left_wrist_roll_joint",
+      "right_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "right_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "joint_pos_limits": [
+      [
+        -2.5306997299194336,
+        2.8797998428344727
+      ],
+      [
+        -2.5306997299194336,
+        2.8797998428344727
+      ],
+      [
+        -2.618000030517578,
+        2.618000030517578
+      ],
+      [
+        -0.5235999226570129,
+        2.967099666595459
+      ],
+      [
+        -2.967099666595459,
+        0.5235999226570129
+      ],
+      [
+        -0.5199999213218689,
+        0.5199999213218689
+      ],
+      [
+        -2.7576000690460205,
+        2.7576000690460205
+      ],
+      [
+        -2.7576000690460205,
+        2.7576000690460205
+      ],
+      [
+        -0.5199999213218689,
+        0.5199999213218689
+      ],
+      [
+        -0.08726699650287628,
+        2.8797998428344727
+      ],
+      [
+        -0.08726699650287628,
+        2.8797998428344727
+      ],
+      [
+        -3.0891997814178467,
+        2.6703999042510986
+      ],
+      [
+        -3.0891997814178467,
+        2.6703999042510986
+      ],
+      [
+        -0.8726699352264404,
+        0.5235999226570129
+      ],
+      [
+        -0.8726699352264404,
+        0.5235999226570129
+      ],
+      [
+        -1.5881999731063843,
+        2.251499652862549
+      ],
+      [
+        -2.251499652862549,
+        1.5881999731063843
+      ],
+      [
+        -0.26179996132850647,
+        0.26179996132850647
+      ],
+      [
+        -0.26179996132850647,
+        0.26179996132850647
+      ],
+      [
+        -2.618000030517578,
+        2.618000030517578
+      ],
+      [
+        -2.618000030517578,
+        2.618000030517578
+      ],
+      [
+        -1.0471998453140259,
+        2.0943996906280518
+      ],
+      [
+        -1.0471998453140259,
+        2.0943996906280518
+      ],
+      [
+        -1.9722198247909546,
+        1.9722198247909546
+      ],
+      [
+        -1.9722198247909546,
+        1.9722198247909546
+      ],
+      [
+        -1.6144298315048218,
+        1.6144298315048218
+      ],
+      [
+        -1.6144298315048218,
+        1.6144298315048218
+      ],
+      [
+        -1.6144298315048218,
+        1.6144298315048218
+      ],
+      [
+        -1.6144298315048218,
+        1.6144298315048218
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        -0.09999999403953552,
+        1.2999998331069946
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        -0.09999999403953552,
+        1.2999998331069946
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        -0.09999999403953552,
+        0.6000000238418579
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        0.0,
+        1.6999999284744263
+      ],
+      [
+        -0.09999999403953552,
+        0.6000000238418579
+      ],
+      [
+        0.0,
+        0.7999999523162842
+      ],
+      [
+        0.0,
+        0.7999999523162842
+      ],
+      [
+        0.0,
+        1.2000000476837158
+      ],
+      [
+        0.0,
+        1.2000000476837158
+      ]
+    ],
+    "soft_joint_pos_limits": [
+      [
+        -2.2601747512817383,
+        2.6092748641967773
+      ],
+      [
+        -2.2601747512817383,
+        2.6092748641967773
+      ],
+      [
+        -2.3561999797821045,
+        2.3561999797821045
+      ],
+      [
+        -0.34906482696533203,
+        2.792564630508423
+      ],
+      [
+        -2.792564630508423,
+        0.34906482696533203
+      ],
+      [
+        -0.4679999053478241,
+        0.4679999053478241
+      ],
+      [
+        -2.481839895248413,
+        2.481839895248413
+      ],
+      [
+        -2.481839895248413,
+        2.481839895248413
+      ],
+      [
+        -0.4679999053478241,
+        0.4679999053478241
+      ],
+      [
+        0.061086416244506836,
+        2.7314465045928955
+      ],
+      [
+        0.061086416244506836,
+        2.7314465045928955
+      ],
+      [
+        -2.8012197017669678,
+        2.3824198246002197
+      ],
+      [
+        -2.8012197017669678,
+        2.3824198246002197
+      ],
+      [
+        -0.8028564453125,
+        0.4537864029407501
+      ],
+      [
+        -0.8028564453125,
+        0.4537864029407501
+      ],
+      [
+        -1.3962149620056152,
+        2.0595147609710693
+      ],
+      [
+        -2.0595147609710693,
+        1.3962149620056152
+      ],
+      [
+        -0.23561996221542358,
+        0.23561996221542358
+      ],
+      [
+        -0.23561996221542358,
+        0.23561996221542358
+      ],
+      [
+        -2.3561999797821045,
+        2.3561999797821045
+      ],
+      [
+        -2.3561999797821045,
+        2.3561999797821045
+      ],
+      [
+        -0.8901198506355286,
+        1.9373197555541992
+      ],
+      [
+        -0.8901198506355286,
+        1.9373197555541992
+      ],
+      [
+        -1.7749978303909302,
+        1.7749978303909302
+      ],
+      [
+        -1.7749978303909302,
+        1.7749978303909302
+      ],
+      [
+        -1.4529868364334106,
+        1.4529868364334106
+      ],
+      [
+        -1.4529868364334106,
+        1.4529868364334106
+      ],
+      [
+        -1.4529868364334106,
+        1.4529868364334106
+      ],
+      [
+        -1.4529868364334106,
+        1.4529868364334106
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        -0.030000030994415283,
+        1.2299997806549072
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        -0.030000030994415283,
+        1.2299997806549072
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        -0.0650000274181366,
+        0.565000057220459
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        0.08500003814697266,
+        1.6149998903274536
+      ],
+      [
+        -0.0650000274181366,
+        0.565000057220459
+      ],
+      [
+        0.04000002145767212,
+        0.7599999308586121
+      ],
+      [
+        0.04000002145767212,
+        0.7599999308586121
+      ],
+      [
+        0.06000000238418579,
+        1.1400001049041748
+      ],
+      [
+        0.06000000238418579,
+        1.1400001049041748
+      ]
+    ],
+    "joint_velocity_limits": [
+      32.0,
+      32.0,
+      32.0,
+      20.0,
+      20.0,
+      37.0,
+      32.0,
+      32.0,
+      37.0,
+      20.0,
+      20.0,
+      37.0,
+      37.0,
+      37.0,
+      37.0,
+      37.0,
+      37.0,
+      37.0,
+      37.0,
+      37.0,
+      37.0,
+      37.0,
+      37.0,
+      37.0,
+      37.0,
+      22.0,
+      22.0,
+      22.0,
+      22.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0
+    ],
+    "joint_effort_limits": [
+      88.0,
+      88.0,
+      88.0,
+      139.0,
+      139.0,
+      50.0,
+      88.0,
+      88.0,
+      50.0,
+      139.0,
+      139.0,
+      25.0,
+      25.0,
+      50.0,
+      50.0,
+      25.0,
+      25.0,
+      50.0,
+      50.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      25.0,
+      5.0,
+      5.0,
+      5.0,
+      5.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0
+    ],
+    "scene_mode": "object",
+    "velocity_obs_names": [
+      "left_hip_pitch_joint",
+      "right_hip_pitch_joint",
+      "waist_yaw_joint",
+      "left_hip_roll_joint",
+      "right_hip_roll_joint",
+      "waist_roll_joint",
+      "left_hip_yaw_joint",
+      "right_hip_yaw_joint",
+      "waist_pitch_joint",
+      "left_knee_joint",
+      "right_knee_joint",
+      "left_shoulder_pitch_joint",
+      "right_shoulder_pitch_joint",
+      "left_ankle_pitch_joint",
+      "right_ankle_pitch_joint",
+      "left_shoulder_roll_joint",
+      "right_shoulder_roll_joint",
+      "left_ankle_roll_joint",
+      "right_ankle_roll_joint",
+      "left_shoulder_yaw_joint",
+      "right_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "right_elbow_joint",
+      "left_wrist_roll_joint",
+      "right_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "right_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_wrist_yaw_joint"
+    ],
+    "tracked_body_names": [
+      "pelvis",
+      "left_hip_roll_link",
+      "left_knee_link",
+      "left_ankle_roll_link",
+      "right_hip_roll_link",
+      "right_knee_link",
+      "right_ankle_roll_link",
+      "torso_link",
+      "left_shoulder_roll_link",
+      "left_elbow_link",
+      "left_wrist_yaw_link",
+      "right_shoulder_roll_link",
+      "right_elbow_link",
+      "right_wrist_yaw_link",
+      "L_thumb_distal",
+      "L_index_intermediate",
+      "L_middle_intermediate",
+      "L_ring_intermediate",
+      "L_pinky_intermediate",
+      "R_thumb_distal",
+      "R_index_intermediate",
+      "R_middle_intermediate",
+      "R_ring_intermediate",
+      "R_pinky_intermediate"
+    ],
+    "action_offset": [
+      -0.312,
+      -0.312,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.669,
+      0.669,
+      0.2,
+      0.2,
+      -0.363,
+      -0.363,
+      0.2,
+      -0.2,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.6,
+      0.6,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "action_scale": [
+      0.5475464652142303,
+      0.5475464652142303,
+      0.5475464652142303,
+      0.3506614663788243,
+      0.3506614663788243,
+      0.43857731392336724,
+      0.5475464652142303,
+      0.5475464652142303,
+      0.43857731392336724,
+      0.3506614663788243,
+      0.3506614663788243,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.43857731392336724,
+      0.07450087032950714,
+      0.07450087032950714,
+      0.07450087032950714,
+      0.07450087032950714,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ]
+  },
+  "files_sha256": {
+    "meshes/0669e0e33077_mesh_8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b.STL": "8571a0a19bc4916fa55f91449f51d5fdefd751000054865a842449429d5f155b",
+    "meshes/10402ae694a6_mesh_b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97.STL": "b67c347a05abc3e8ddae600d98a082bee273bb39f8e651647708b0a7140a8a97",
+    "meshes/11ea8354c263_mesh_70b45ce591e4933313111ba9a3ec9ca2a28385bd6561a94caac243d35cef7997.obj": "70b45ce591e4933313111ba9a3ec9ca2a28385bd6561a94caac243d35cef7997",
+    "meshes/175faae9be15_mesh_8487162b420ab642a9cd8458426900e5ba00809df81d0238d89e8816d9ef8ed5.obj": "8487162b420ab642a9cd8458426900e5ba00809df81d0238d89e8816d9ef8ed5",
+    "meshes/1806ebb9ad38_mesh_36fc62c609800ce6d4521ae6f3c4c9b8a732be28654f32f04893696c17e6930c.STL": "36fc62c609800ce6d4521ae6f3c4c9b8a732be28654f32f04893696c17e6930c",
+    "meshes/19e0b8f89b05_mesh_ed0a29d2376e8874f724bc2c20384eeec93d8268e59bb8c45628335f7ab6742e.STL": "ed0a29d2376e8874f724bc2c20384eeec93d8268e59bb8c45628335f7ab6742e",
+    "meshes/1cc9f1aa35fd_mesh_bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6.STL": "bc9dece2d12509707e0057ba2e48df8f3d56db0c79410212963a25e8a50f61a6",
+    "meshes/23dca2539690_mesh_15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9.STL": "15be426539ec1be70246d4d82a168806db64a41301af8b35c197a33348c787a9",
+    "meshes/29ca738bd608_mesh_d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d.STL": "d49e3abc6f5b12e532062cd575b87b5ef40cd2a3fc18f54a1ca5bba4f773d51d",
+    "meshes/2e6412cfaa6b_mesh_7e93b55f2ae73fe0f62cd27e81d8a4620211068cb1c9b25e6414e802a37541ee.STL": "7e93b55f2ae73fe0f62cd27e81d8a4620211068cb1c9b25e6414e802a37541ee",
+    "meshes/3089975a659c_mesh_4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4.STL": "4725168105ee768ee31638ef22b53f6be2d7641bfd7cfefe803488d884776fa4",
+    "meshes/33191777688f_mesh_1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab.STL": "1be925d7aa268bb8fddf5362b9173066890c7d32092c05638608126e59d1e2ab",
+    "meshes/33e99207b0c0_mesh_d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477.STL": "d22f8f3b3127f15a63e5be1ee273cd5075786c3142f1c3d9f76cbf43d2a26477",
+    "meshes/44b6707037f0_mesh_a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f.STL": "a7ee9212ff5b94d6cb7f52bb1bbf3f352194d5b598acff74f4c77d340c5b344f",
+    "meshes/477778f1ea8d_mesh_02c6f34259e5b0545430671ef3b57e3b209ae326ed315d483f0ec6f91cbb2470.obj": "02c6f34259e5b0545430671ef3b57e3b209ae326ed315d483f0ec6f91cbb2470",
+    "meshes/4c21ae4ab4d8_mesh_962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81.STL": "962b97c48f9ce9e8399f45dd9522e0865d19aa9fd299406b2d475a8fc4a53e81",
+    "meshes/4d02460eb5e4_mesh_4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6.STL": "4c254ef66a356f492947f360dd931965477b631e3fcc841f91ccc46d945d54f6",
+    "meshes/50a905139611_mesh_5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420.STL": "5cc5c2c7a312329e3feeb2b03d3fc09fc29705bd01864f6767e51be959662420",
+    "meshes/55fe36719e34_mesh_fb8a797b2f05a9b054c11b71064e098892acdce02c108f6a1db7ef68a80e2a4a.obj": "fb8a797b2f05a9b054c11b71064e098892acdce02c108f6a1db7ef68a80e2a4a",
+    "meshes/5afcab64c66a_mesh_46619bd6a887615d7dfe850d39a6f5d8f8c5ecfa9429c567338f3a659a5d4d75.STL": "46619bd6a887615d7dfe850d39a6f5d8f8c5ecfa9429c567338f3a659a5d4d75",
+    "meshes/5f72724a50fd_mesh_a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b.STL": "a16d88aa6ddac8083aa7ad55ed317bea44b1fa003d314fba88965b7ed0f3b55b",
+    "meshes/646c33302843_mesh_b4d84504242a99fa915c4ed5195ce4724c67cb94d9217cd4c254cfb5937ecf5c.STL": "b4d84504242a99fa915c4ed5195ce4724c67cb94d9217cd4c254cfb5937ecf5c",
+    "meshes/65ce807a7f4b_mesh_1aa3fb46f689251ee38f5262b71364c680f70d1ad1dd9c6f1cae8c098b0e8422.STL": "1aa3fb46f689251ee38f5262b71364c680f70d1ad1dd9c6f1cae8c098b0e8422",
+    "meshes/66d007965110_mesh_9711fac7df0c09a372e1529f74b9d506d37abf3ebc3241d976ad45e5ee7e2d69.STL": "9711fac7df0c09a372e1529f74b9d506d37abf3ebc3241d976ad45e5ee7e2d69",
+    "meshes/66deb5e5d435_mesh_5e64ea976ecf08c46e8cb80a5dd56ee3e8c5f36a0573ab3c69160d9337f941e1.STL": "5e64ea976ecf08c46e8cb80a5dd56ee3e8c5f36a0573ab3c69160d9337f941e1",
+    "meshes/67124ee5b57b_mesh_ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c.STL": "ec6db442b11f25eed898b5add07940c85d804f300de24dcbd264ccd8be7d554c",
+    "meshes/694ac90e0b3e_mesh_3260da05cce82fdbd2300e8527338d2841bbc0fb74876d2199b4ded16ada0123.obj": "3260da05cce82fdbd2300e8527338d2841bbc0fb74876d2199b4ded16ada0123",
+    "meshes/6c645e457dfa_mesh_8c601e7aa8e1c91310a75190dfb6b95a8dc981b707e5f104f9ca9ecbea118b34.STL": "8c601e7aa8e1c91310a75190dfb6b95a8dc981b707e5f104f9ca9ecbea118b34",
+    "meshes/715665be61cf_mesh_180ab4ac01dab60407d0b33819883eb0ec869e4d4f349f786972135c7114fc0d.STL": "180ab4ac01dab60407d0b33819883eb0ec869e4d4f349f786972135c7114fc0d",
+    "meshes/75df06e8bb96_mesh_bab304acdfbd5d62366a156247210e9c05208ee0a6b90971d7f9a95a0d43a6e5.obj": "bab304acdfbd5d62366a156247210e9c05208ee0a6b90971d7f9a95a0d43a6e5",
+    "meshes/855d092deecd_mesh_a422f1556e8c9299f342b49a521663a0503d6d54f59e76ca73eb8b4bb4295db6.obj": "a422f1556e8c9299f342b49a521663a0503d6d54f59e76ca73eb8b4bb4295db6",
+    "meshes/86b9bf3388c2_mesh_fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3.STL": "fa752198accd104d5c4c3a01382e45165b944fbbc5acce085059223324e5bed3",
+    "meshes/8d206e847446_mesh_cbb256a70c17e21c995df66807f0755dc136d0312df245112d6d4bfcd29c43a4.STL": "cbb256a70c17e21c995df66807f0755dc136d0312df245112d6d4bfcd29c43a4",
+    "meshes/8e5f91ed188a_mesh_ca2a68fed635eca290b234fbdc649779036ba5bac753addcb7ce6a086ad95949.STL": "ca2a68fed635eca290b234fbdc649779036ba5bac753addcb7ce6a086ad95949",
+    "meshes/8fc8dc1bf8e3_mesh_63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8.STL": "63c4008449c9bbe701a6e2b557b7a252e90cf3a5abcf54cee46862b9a69f8ec8",
+    "meshes/91d083aeba17_mesh_e9145af7a515bce4c1c06d16b5be8900ec3f8375fc8e34d371315ce76f600877.STL": "e9145af7a515bce4c1c06d16b5be8900ec3f8375fc8e34d371315ce76f600877",
+    "meshes/93ef1a1c8cf2_mesh_6942ada1189cdf442124c6b8935f3e3a3ae310092a3a1414fdeb0bd6d23578bb.STL": "6942ada1189cdf442124c6b8935f3e3a3ae310092a3a1414fdeb0bd6d23578bb",
+    "meshes/95bb3d9d25d2_mesh_83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b.STL": "83f8fb3a726bf9613d65dd14f0f447cb918c3c95b3938042a0c9c09749267d3b",
+    "meshes/9b7b58c7e1d0_mesh_564aa8c3d2ff0e51b75736a8b01b4c309c7098582a424ea1391ccb75125519d8.STL": "564aa8c3d2ff0e51b75736a8b01b4c309c7098582a424ea1391ccb75125519d8",
+    "meshes/a0e06bb0666d_mesh_1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e.STL": "1aa97e9748e924336567992181f78c7cd0652fd52a4afcca3df6b2ef6f9e712e",
+    "meshes/a3e70286e779_mesh_b49b6463f801f0402bac9c65bb989c4097f6d2c1fa1597ba560aedd640561778.STL": "b49b6463f801f0402bac9c65bb989c4097f6d2c1fa1597ba560aedd640561778",
+    "meshes/a77988d25534_mesh_b677bcdcddcd90ff4b005f83daa9e50eb4003d5e67ea4eeefbf857718716c164.STL": "b677bcdcddcd90ff4b005f83daa9e50eb4003d5e67ea4eeefbf857718716c164",
+    "meshes/b1d8d5b3e71c_mesh_b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9.STL": "b251d8e05047f695d0f536cd78c11973cfa4e78d08cfe82759336cc3471de3a9",
+    "meshes/b2b7ba35c5d4_mesh_347212bdb22d80fb364dd889de934d6fbb935e38d1f24c682caed84f7b6ea8cb.STL": "347212bdb22d80fb364dd889de934d6fbb935e38d1f24c682caed84f7b6ea8cb",
+    "meshes/b4f511e167c5_mesh_e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6.STL": "e4f3c99d7f4a7d34eadbef9461fc66e3486cb5442db1ec50c86317d459f1a9c6",
+    "meshes/bded50550395_mesh_005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411.STL": "005fb67fbd3eff94aa8bf4a6e83238174e9f91b6721f7111594322f223724411",
+    "meshes/c12b81e3f505_mesh_5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31.STL": "5ba6bbc888e630550140d3c26763f10206da8c8bd30ed886b8ede41c61f57a31",
+    "meshes/c1f360b77157_mesh_f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52.STL": "f0d1cfd02fcf0d42f95e678eeca33da3afbcc366ffba5c052847773ec4f31d52",
+    "meshes/c4cc36214d1b_mesh_24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02.STL": "24cdb387e0128dfe602770a81c56cdce3a0181d34d039a11d1aaf8819b7b8c02",
+    "meshes/c7e49290407c_mesh_c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f.STL": "c4092af943141d4d9f74232f3cfa345afc6565f46a077793b8ae0e68b39dc33f",
+    "meshes/c86d5e56398d_mesh_a517debff6b924c22ae0f87dbb6aac199a1f130c7fef353a7d659e365f30b1f4.STL": "a517debff6b924c22ae0f87dbb6aac199a1f130c7fef353a7d659e365f30b1f4",
+    "meshes/c8750df0f6d7_mesh_33ab4e97801bd5421903a78f5977a44e477ae8653eaf32358d35633e465411e0.STL": "33ab4e97801bd5421903a78f5977a44e477ae8653eaf32358d35633e465411e0",
+    "meshes/c9424445176c_mesh_8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477.STL": "8d92b9e3d3a636761150bb8025e32514c4602b91c7028d523ee42b3e632de477",
+    "meshes/cf87c72d0d3d_mesh_c157dfe5b666efb1c3d51342e56f5caad2fc350930ac21ee1e02d956c1034ca3.STL": "c157dfe5b666efb1c3d51342e56f5caad2fc350930ac21ee1e02d956c1034ca3",
+    "meshes/d2424f155f68_mesh_09c120f7fb7761aa97d89240cd8cb8e30c40ee60093cbb8b1c2e13a68a8e3845.STL": "09c120f7fb7761aa97d89240cd8cb8e30c40ee60093cbb8b1c2e13a68a8e3845",
+    "meshes/d26f16a89b4f_mesh_31efe2685f9e4f5b82741d943d937dc3dc9c608202e55bfed360d6549d03efc7.obj": "31efe2685f9e4f5b82741d943d937dc3dc9c608202e55bfed360d6549d03efc7",
+    "meshes/d48e5779f77e_mesh_a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5.STL": "a0b76489271da0c72461a344c9ffb0f0c6e64f019ea5014c1624886c442a2fe5",
+    "meshes/df2ed4e14113_mesh_11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723.STL": "11ddb46f2098efbbd8816b1d65893632d8e78be936376c7cdcd6771899ccc723",
+    "meshes/e4a9ddf4776b_mesh_91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf.STL": "91f25922ee8a7c3152790051bebad17b4d9cd243569c38fe340285ff93a97acf",
+    "meshes/e78cae9d666d_mesh_4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5.STL": "4b66222ea56653e627711b56d0a8949b4920da5df091da0ceb343f54e884e3a5",
+    "meshes/ea1834014198_mesh_7d8508c65db44e2349f37e8ab4c057d204a40093d4733897ae5b51075b00f5e9.STL": "7d8508c65db44e2349f37e8ab4c057d204a40093d4733897ae5b51075b00f5e9",
+    "meshes/ea56c76f3a93_mesh_d87cb704d80de840555d0a393117d32f9bd5e91425e0458363e0a799aa4e5339.STL": "d87cb704d80de840555d0a393117d32f9bd5e91425e0458363e0a799aa4e5339",
+    "meshes/f52ee21b7922_mesh_ca3c7bd98977d379221742b1fc1e16a816df9a711d9a77095aafee309f290a4d.obj": "ca3c7bd98977d379221742b1fc1e16a816df9a711d9a77095aafee309f290a4d",
+    "meshes/f8af0c8446a4_mesh_fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88.STL": "fb9df21687773522598dc384f1a2945c7519f11cbc8bd372a49170316d6eee88",
+    "meshes/f8eebd60c9cf_mesh_9425aea7ebbf6d1dfb2eb0714fb44dfaea6b6a81c71d6e96c8d3950f636dfa62.STL": "9425aea7ebbf6d1dfb2eb0714fb44dfaea6b6a81c71d6e96c8d3950f636dfa62",
+    "meshes/fa12daaa3bf0_mesh_edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c.STL": "edc387c9a0ba8c2237e9b296d32531426fabeb6f53e58df45c76106bca74148c",
+    "meshes/fa4695b4239b_mesh_e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668.STL": "e479c2936ca2057e9eb2f7dff6c189b7419d7b8484dea0b298cbb36a2a6aa668",
+    "meshes/fa8e645a5dbe_mesh_9f35b78a9cab1007ac8b73023a5862ed055d33951b5742f9a783997d38e99551.STL": "9f35b78a9cab1007ac8b73023a5862ed055d33951b5742f9a783997d38e99551",
+    "motion.npz": "60c2247d7cd6168fb9ceacda1a7db72d30bbf316e04e69f3f0a049857beb2fe2",
+    "policy.onnx": "1018b22cbdfd4c21d860d21c8d34069259abfeb5398765b12d7a7d5cce6dfb57",
+    "scene.xml": "d8525d1feac80205411f81ffdefe62111f3cc62b39fea5e51d61cc58a6f15b83"
+  }
+}

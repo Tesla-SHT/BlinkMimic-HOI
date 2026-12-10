@@ -1,0 +1,11 @@
+# Single-clip BlinkMimic on a 24 GiB workstation. CLI learner flags override these defaults.
+num_envs: 1024
+iterations: 2500
+buffer_steps: 256
+horizon: 16
+pi_batch: 256
+wm_batch: 512
+wm_hidden: "512,512,256"
+enc_hidden: "512,256,128"
+dec_hidden: "512,256,128"
+log_every: 25

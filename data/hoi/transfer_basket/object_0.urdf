@@ -1,0 +1,49 @@
+<robot name="basket">
+  <material name="basket_brown">
+    <color rgba="0.55 0.32 0.12 1.0" />
+  </material>
+  <link name="basket">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.411" />
+      <inertia ixx="0.003381" ixy="0" ixz="0" iyy="0.004387" iyz="0" izz="0.003244" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/mesh_e6f83bdadddcc262d555fe12e6ffe98592b516086b58eaff534a568cbe2b9bab.obj" scale="1 1 1" />
+      </geometry>
+      <material name="basket_brown" />
+    </visual>
+    <collision>
+      <origin xyz="0 -0.08285 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.249 0.015 0.257" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.1185 0.0075 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.1657 0.257" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.1185 0.0075 0" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.1657 0.257" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0.0075 0.1225" rpy="0 0 0" />
+      <geometry>
+        <box size="0.225 0.1657 0.012" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0.0075 -0.1225" rpy="0 0 0" />
+      <geometry>
+        <box size="0.225 0.1657 0.012" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

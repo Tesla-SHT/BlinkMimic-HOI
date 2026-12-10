@@ -1,0 +1,20 @@
+{
+  "source_motion_sha256": "d7c51354fc3ab78a27e8dc31dc75651990b3d4eecd64def2299b6c9f89e9378a",
+  "motion_sha256": "f6e5ee68f06fcb61f37dc46587a8cefdbe7c9146859e61e3f94718cbb5c173a8",
+  "contact_target_link_names_left": [
+    "L_thumb_proximal_base",
+    "L_thumb_intermediate",
+    "L_index_intermediate",
+    "L_middle_intermediate",
+    "L_ring_intermediate",
+    "L_pinky_intermediate"
+  ],
+  "contact_target_link_names_right": [
+    "R_thumb_proximal_base",
+    "R_thumb_intermediate",
+    "R_index_intermediate",
+    "R_middle_intermediate",
+    "R_ring_intermediate",
+    "R_pinky_intermediate"
+  ]
+}

@@ -1,0 +1,26 @@
+<robot name="utility_cart">
+  <material name="supporter_green">
+    <color rgba="0.18 0.52 0.38 1.0" />
+  </material>
+
+  <link name="utility_cart">
+    <inertial>
+      <origin xyz="0.071759 0.316531 -0.005302" rpy="1.570796327 -0.02693026 -3.141592654" />
+      <mass value="4.2" />
+      <inertia ixx="0.011375" ixy="0" ixz="0" iyy="0.011375" iyz="0" izz="0.02268" />
+    </inertial>
+    <visual>
+      <origin xyz="0.071759 0.316531 -0.005302" rpy="1.570796327 -0.02693026 -3.141592654" />
+      <geometry>
+        <box size="0.18 0.18 0.01" />
+      </geometry>
+      <material name="supporter_green" />
+    </visual>
+    <collision>
+      <origin xyz="0.071759 0.316531 -0.005302" rpy="1.570796327 -0.02693026 -3.141592654" />
+      <geometry>
+        <box size="0.18 0.18 0.01" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

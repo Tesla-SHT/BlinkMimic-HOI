@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "Please cite BlinkMimic-HOI when using this software, BlinkMimic 2 for the training backend, and DexWeave and the source datasets for the motions you use."
+title: BlinkMimic-HOI
+type: software
+authors:
+  - family-names: Shen
+    given-names: Haotian
+    website: https://github.com/Tesla-SHT
+    email: 2036230339@qq.com
+repository-code: https://github.com/Tesla-SHT/BlinkMimic-HOI
+license: MIT
+references:
+  - type: software
+    title: "BlinkMimic 2: A Whole-Body Tracker for All of BONES-SEED in About 15 Minutes on One GPU"
+    authors:
+      - family-names: Li
+        given-names: Jiayu
+    repository-code: https://github.com/jyl681/blinkmimic2
+  - type: article
+    title: "DexWeave: Learning Dexterous Humanoid Loco-Manipulation from Human Demonstrations"
+    authors:
+      - family-names: Sun
+        given-names: Naichuan
+      - family-names: Shen
+        given-names: Haotian
+      - family-names: Zhang
+        given-names: Yizhang
+      - family-names: Feng
+        given-names: Luying
+      - family-names: Wang
+        given-names: Haoze
+      - family-names: Xiangli
+        given-names: Yuanbo
+      - family-names: Jin
+        given-names: Yaochu
+      - family-names: Liu
+        given-names: Peidong
+    journal: arXiv
+    year: 2026
+    doi: 10.48550/arXiv.2609.34724
+    url: https://arxiv.org/abs/2609.34724

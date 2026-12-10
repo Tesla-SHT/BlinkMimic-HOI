@@ -1,0 +1,455 @@
+<robot name="serving_bowl_043939e402e0">
+  <link name="object">
+    <inertial>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
+      <mass value="0.515999972820282" />
+      <inertia ixx="0.0023843935218127543" iyy="0.004299123008364532" izz="0.0023843935218127543" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/mesh_6f491dab78315d617170c7de1297c7b22a09acd4e5010d567508cc8590df1a55.obj" />
+      </geometry>
+      <material name="object_color">
+        <color rgba="0.55 0.65 0.75 1" />
+      </material>
+    </visual>
+    <collision name="base">
+      <origin xyz="0.000000000 -0.034450000 0.000000000" rpy="1.570796327 0.000000000 0.000000000" />
+      <geometry>
+        <cylinder radius="0.043500000" length="0.005000000" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_0">
+      <origin xyz="0.054000000 -0.031225000 0.000000000" rpy="-2.843595730 -1.570796327 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_1">
+      <origin xyz="0.052159995 -0.031225000 0.013976228" rpy="0.297996924 -1.308996939 3.141592654" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_2">
+      <origin xyz="0.046765372 -0.031225000 0.027000000" rpy="0.297996924 -1.047197551 3.141592654" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_3">
+      <origin xyz="0.038183766 -0.031225000 0.038183766" rpy="0.297996924 -0.785398163 3.141592654" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_4">
+      <origin xyz="0.027000000 -0.031225000 0.046765372" rpy="0.297996924 -0.523598776 3.141592654" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_5">
+      <origin xyz="0.013976228 -0.031225000 0.052159995" rpy="0.297996924 -0.261799388 3.141592654" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_6">
+      <origin xyz="0.000000000 -0.031225000 0.054000000" rpy="0.297996924 0.000000000 3.141592654" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_7">
+      <origin xyz="-0.013976228 -0.031225000 0.052159995" rpy="0.297996924 0.261799388 3.141592654" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_8">
+      <origin xyz="-0.027000000 -0.031225000 0.046765372" rpy="0.297996924 0.523598776 3.141592654" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_9">
+      <origin xyz="-0.038183766 -0.031225000 0.038183766" rpy="0.297996924 0.785398163 3.141592654" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_10">
+      <origin xyz="-0.046765372 -0.031225000 0.027000000" rpy="0.297996924 1.047197551 3.141592654" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_11">
+      <origin xyz="-0.052159995 -0.031225000 0.013976228" rpy="0.297996924 1.308996939 3.141592654" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_12">
+      <origin xyz="-0.054000000 -0.031225000 0.000000000" rpy="-2.843595730 1.570796327 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_13">
+      <origin xyz="-0.052159995 -0.031225000 -0.013976228" rpy="-2.843595730 1.308996939 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_14">
+      <origin xyz="-0.046765372 -0.031225000 -0.027000000" rpy="-2.843595730 1.047197551 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_15">
+      <origin xyz="-0.038183766 -0.031225000 -0.038183766" rpy="-2.843595730 0.785398163 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_16">
+      <origin xyz="-0.027000000 -0.031225000 -0.046765372" rpy="-2.843595730 0.523598776 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_17">
+      <origin xyz="-0.013976228 -0.031225000 -0.052159995" rpy="-2.843595730 0.261799388 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_18">
+      <origin xyz="-0.000000000 -0.031225000 -0.054000000" rpy="-2.843595730 0.000000000 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_19">
+      <origin xyz="0.013976228 -0.031225000 -0.052159995" rpy="-2.843595730 -0.261799388 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_20">
+      <origin xyz="0.027000000 -0.031225000 -0.046765372" rpy="-2.843595730 -0.523598776 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_21">
+      <origin xyz="0.038183766 -0.031225000 -0.038183766" rpy="-2.843595730 -0.785398163 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_22">
+      <origin xyz="0.046765372 -0.031225000 -0.027000000" rpy="-2.843595730 -1.047197551 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_0_23">
+      <origin xyz="0.052159995 -0.031225000 -0.013976228" rpy="-2.843595730 -1.308996939 0.000000000" />
+      <geometry>
+        <box size="0.017153004 0.005000000 0.022368216" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_0">
+      <origin xyz="0.071500000 -0.021000000 0.000000000" rpy="-2.356194490 -1.570796327 0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_1">
+      <origin xyz="0.069063697 -0.021000000 0.018505562" rpy="0.785398163 -1.308996939 3.141592654" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_2">
+      <origin xyz="0.061920816 -0.021000000 0.035750000" rpy="0.785398163 -1.047197551 3.141592654" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_3">
+      <origin xyz="0.050558135 -0.021000000 0.050558135" rpy="0.785398163 -0.785398163 3.141592654" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_4">
+      <origin xyz="0.035750000 -0.021000000 0.061920816" rpy="0.785398163 -0.523598776 3.141592654" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_5">
+      <origin xyz="0.018505562 -0.021000000 0.069063697" rpy="0.785398163 -0.261799388 3.141592654" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_6">
+      <origin xyz="0.000000000 -0.021000000 0.071500000" rpy="0.785398163 0.000000000 3.141592654" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_7">
+      <origin xyz="-0.018505562 -0.021000000 0.069063697" rpy="0.785398163 0.261799388 3.141592654" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_8">
+      <origin xyz="-0.035750000 -0.021000000 0.061920816" rpy="0.785398163 0.523598776 3.141592654" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_9">
+      <origin xyz="-0.050558135 -0.021000000 0.050558135" rpy="0.785398163 0.785398163 3.141592654" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_10">
+      <origin xyz="-0.061920816 -0.021000000 0.035750000" rpy="0.785398163 1.047197551 3.141592654" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_11">
+      <origin xyz="-0.069063697 -0.021000000 0.018505562" rpy="0.785398163 1.308996939 3.141592654" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_12">
+      <origin xyz="-0.071500000 -0.021000000 0.000000000" rpy="-2.356194490 1.570796327 0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_13">
+      <origin xyz="-0.069063697 -0.021000000 -0.018505562" rpy="-2.356194490 1.308996939 0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_14">
+      <origin xyz="-0.061920816 -0.021000000 -0.035750000" rpy="-2.356194490 1.047197551 -0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_15">
+      <origin xyz="-0.050558135 -0.021000000 -0.050558135" rpy="-2.356194490 0.785398163 0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_16">
+      <origin xyz="-0.035750000 -0.021000000 -0.061920816" rpy="-2.356194490 0.523598776 0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_17">
+      <origin xyz="-0.018505562 -0.021000000 -0.069063697" rpy="-2.356194490 0.261799388 0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_18">
+      <origin xyz="-0.000000000 -0.021000000 -0.071500000" rpy="-2.356194490 0.000000000 0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_19">
+      <origin xyz="0.018505562 -0.021000000 -0.069063697" rpy="-2.356194490 -0.261799388 0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_20">
+      <origin xyz="0.035750000 -0.021000000 -0.061920816" rpy="-2.356194490 -0.523598776 0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_21">
+      <origin xyz="0.050558135 -0.021000000 -0.050558135" rpy="-2.356194490 -0.785398163 0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_22">
+      <origin xyz="0.061920816 -0.021000000 -0.035750000" rpy="-2.356194490 -1.047197551 0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_1_23">
+      <origin xyz="0.069063697 -0.021000000 -0.018505562" rpy="-2.356194490 -1.308996939 0.000000000" />
+      <geometry>
+        <box size="0.020876137 0.005000000 0.020198990" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_0">
+      <origin xyz="0.093750000 0.010500000 0.000000000" rpy="-2.127559097 -1.570796327 0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_1">
+      <origin xyz="0.090555546 0.010500000 0.024264285" rpy="1.014033557 -1.308996939 3.141592654" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_2">
+      <origin xyz="0.081189882 0.010500000 0.046875000" rpy="1.014033557 -1.047197551 3.141592654" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_3">
+      <origin xyz="0.066291261 0.010500000 0.066291261" rpy="1.014033557 -0.785398163 3.141592654" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_4">
+      <origin xyz="0.046875000 0.010500000 0.081189882" rpy="1.014033557 -0.523598776 3.141592654" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_5">
+      <origin xyz="0.024264285 0.010500000 0.090555546" rpy="1.014033557 -0.261799388 3.141592654" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_6">
+      <origin xyz="0.000000000 0.010500000 0.093750000" rpy="1.014033557 0.000000000 3.141592654" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_7">
+      <origin xyz="-0.024264285 0.010500000 0.090555546" rpy="1.014033557 0.261799388 3.141592654" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_8">
+      <origin xyz="-0.046875000 0.010500000 0.081189882" rpy="1.014033557 0.523598776 3.141592654" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_9">
+      <origin xyz="-0.066291261 0.010500000 0.066291261" rpy="1.014033557 0.785398163 3.141592654" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_10">
+      <origin xyz="-0.081189882 0.010500000 0.046875000" rpy="1.014033557 1.047197551 3.141592654" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_11">
+      <origin xyz="-0.090555546 0.010500000 0.024264285" rpy="1.014033557 1.308996939 -3.141592654" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_12">
+      <origin xyz="-0.093750000 0.010500000 0.000000000" rpy="-2.127559097 1.570796327 0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_13">
+      <origin xyz="-0.090555546 0.010500000 -0.024264285" rpy="-2.127559097 1.308996939 0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_14">
+      <origin xyz="-0.081189882 0.010500000 -0.046875000" rpy="-2.127559097 1.047197551 0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_15">
+      <origin xyz="-0.066291261 0.010500000 -0.066291261" rpy="-2.127559097 0.785398163 -0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_16">
+      <origin xyz="-0.046875000 0.010500000 -0.081189882" rpy="-2.127559097 0.523598776 0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_17">
+      <origin xyz="-0.024264285 0.010500000 -0.090555546" rpy="-2.127559097 0.261799388 0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_18">
+      <origin xyz="-0.000000000 0.010500000 -0.093750000" rpy="-2.127559097 0.000000000 0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_19">
+      <origin xyz="0.024264285 0.010500000 -0.090555546" rpy="-2.127559097 -0.261799388 0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_20">
+      <origin xyz="0.046875000 0.010500000 -0.081189882" rpy="-2.127559097 -0.523598776 0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_21">
+      <origin xyz="0.066291261 0.010500000 -0.066291261" rpy="-2.127559097 -0.785398163 0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_22">
+      <origin xyz="0.081189882 0.010500000 -0.046875000" rpy="-2.127559097 -1.047197551 0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+    <collision name="wall_2_23">
+      <origin xyz="0.090555546 0.010500000 -0.024264285" rpy="-2.127559097 -1.308996939 0.000000000" />
+      <geometry>
+        <box size="0.028987247 0.005500000 0.058116982" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

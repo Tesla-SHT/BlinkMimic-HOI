@@ -1,0 +1,49 @@
+<robot name="table">
+  <material name="table_brown">
+    <color rgba="0.35 0.28 0.20 1.0" />
+  </material>
+  <link name="table">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="13.8" />
+      <inertia ixx="1.285" ixy="0" ixz="0" iyy="2.326" iyz="0" izz="2.260" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/mesh_58566925cd60526b820c36ce4a30264b8a8a2d9138be340aec404966d6ac2a34.obj" scale="1 1 1" />
+      </geometry>
+      <material name="table_brown" />
+    </visual>
+    <collision>
+      <origin xyz="0 0.3557 0" rpy="0 0 0" />
+      <geometry>
+        <box size="1.1978 0.0167 0.7661" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.56 -0.0085 0.345" rpy="0 0 0" />
+      <geometry>
+        <box size="0.055 0.711 0.055" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.56 -0.0085 -0.345" rpy="0 0 0" />
+      <geometry>
+        <box size="0.055 0.711 0.055" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.56 -0.0085 0.345" rpy="0 0 0" />
+      <geometry>
+        <box size="0.055 0.711 0.055" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.56 -0.0085 -0.345" rpy="0 0 0" />
+      <geometry>
+        <box size="0.055 0.711 0.055" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

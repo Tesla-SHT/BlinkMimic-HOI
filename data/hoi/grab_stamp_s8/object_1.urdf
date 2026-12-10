@@ -1,0 +1,22 @@
+<robot name="grab_table">
+  <link name="object">
+    <inertial>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
+      <mass value="0.30000001192092896" />
+      <inertia ixx="0.007291237927519256" iyy="0.01235332411979921" izz="0.005063588260421622" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/mesh_02c6f34259e5b0545430671ef3b57e3b209ae326ed315d483f0ec6f91cbb2470.obj" />
+      </geometry>
+      <material name="object_color">
+        <color rgba="0.55 0.65 0.75 1" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/mesh_a422f1556e8c9299f342b49a521663a0503d6d54f59e76ca73eb8b4bb4295db6.obj" />
+      </geometry>
+    </collision>
+  </link>
+</robot>

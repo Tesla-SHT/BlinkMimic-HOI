@@ -1,0 +1,97 @@
+<robot name="basket_90_handle50">
+
+  <link name="basket_90_handle50">
+    <inertial>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.483" />
+      <inertia ixx="0.006135" ixy="0" ixz="0" iyy="0.005017" iyz="0" izz="0.005835" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/mesh_77496d6e46bc7cdbacde1bd58cf0f68949017ce8d97c482553883390f1f68dd6.obj" scale="1 1 1" />
+      </geometry>
+    </visual>
+
+    <collision name="base">
+      <origin xyz="0.000000 -0.139450 0.000000" rpy="0.000000 0.000000 0.000000" />
+      <geometry><box size="0.242082 0.015000 0.257000" /></geometry>
+    </collision>
+    <collision name="wall_x_plus">
+      <origin xyz="0.115041 -0.049750 0.000000" rpy="0.000000 0.000000 0.000000" />
+      <geometry><box size="0.012000 0.164400 0.257000" /></geometry>
+    </collision>
+    <collision name="wall_x_minus">
+      <origin xyz="-0.115041 -0.049750 0.000000" rpy="0.000000 0.000000 0.000000" />
+      <geometry><box size="0.012000 0.164400 0.257000" /></geometry>
+    </collision>
+    <collision name="wall_z_plus">
+      <origin xyz="0.000000 -0.049750 0.122500" rpy="0.000000 0.000000 0.000000" />
+      <geometry><box size="0.218082 0.164400 0.012000" /></geometry>
+    </collision>
+    <collision name="wall_z_minus">
+      <origin xyz="0.000000 -0.049750 -0.122500" rpy="0.000000 0.000000 0.000000" />
+      <geometry><box size="0.218082 0.164400 0.012000" /></geometry>
+    </collision>
+    <collision name="handle_0">
+      <origin xyz="0.000000 0.043700 -0.125225" rpy="-1.581809 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.069104" /></geometry>
+    </collision>
+    <collision name="handle_1">
+      <origin xyz="0.000000 0.086300 -0.124450" rpy="-1.437096 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.018254" /></geometry>
+    </collision>
+    <collision name="handle_2">
+      <origin xyz="0.000000 0.102850 -0.120000" rpy="-1.179561 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.018308" /></geometry>
+    </collision>
+    <collision name="handle_3">
+      <origin xyz="0.000000 0.117750 -0.111400" rpy="-0.915801 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.018401" /></geometry>
+    </collision>
+    <collision name="handle_4">
+      <origin xyz="0.000000 0.129950 -0.099200" rpy="-0.654995 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.018401" /></geometry>
+    </collision>
+    <collision name="handle_5">
+      <origin xyz="0.000000 0.138600 -0.084250" rpy="-0.394350 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.018438" /></geometry>
+    </collision>
+    <collision name="handle_6">
+      <origin xyz="0.000000 0.143100 -0.067650" rpy="-0.133701 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.018254" /></geometry>
+    </collision>
+    <collision name="handle_7">
+      <origin xyz="0.000000 0.144250 0.000000" rpy="0.000000 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.119200" /></geometry>
+    </collision>
+    <collision name="handle_8">
+      <origin xyz="0.000000 0.143100 0.067650" rpy="0.133701 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.018254" /></geometry>
+    </collision>
+    <collision name="handle_9">
+      <origin xyz="0.000000 0.138600 0.084250" rpy="0.394350 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.018438" /></geometry>
+    </collision>
+    <collision name="handle_10">
+      <origin xyz="0.000000 0.129950 0.099200" rpy="0.654995 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.018401" /></geometry>
+    </collision>
+    <collision name="handle_11">
+      <origin xyz="0.000000 0.117750 0.111400" rpy="0.915801 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.018401" /></geometry>
+    </collision>
+    <collision name="handle_12">
+      <origin xyz="0.000000 0.102850 0.120000" rpy="1.179561 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.018308" /></geometry>
+    </collision>
+    <collision name="handle_13">
+      <origin xyz="0.000000 0.086300 0.124450" rpy="1.437096 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.018254" /></geometry>
+    </collision>
+    <collision name="handle_14">
+      <origin xyz="0.000000 0.043700 0.125225" rpy="1.581809 0.000000 0.000000" />
+      <geometry><box size="0.050000 0.005800 0.069104" /></geometry>
+    </collision>
+  </link>
+</robot>

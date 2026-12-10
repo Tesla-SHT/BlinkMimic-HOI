@@ -1,0 +1,3 @@
+# Diffuse color from the packaged object URDF.
+newmtl material_0
+Kd 0.55 0.65 0.75

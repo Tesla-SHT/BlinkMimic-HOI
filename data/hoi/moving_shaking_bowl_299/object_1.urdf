@@ -1,0 +1,62 @@
+<robot name="table_3e8a5d806545">
+  <link name="object">
+    <inertial>
+      <origin xyz="0.0 0.0 0.0" rpy="0 0 0" />
+      <mass value="13.800000190734863" />
+      <inertia ixx="1.2845946607548537" iyy="2.3248791896330077" izz="2.2595826487305204" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="meshes/mesh_4bec650debfa8db8f8124044894d12fea266f28062d2f06358c2755246351376.obj" />
+      </geometry>
+      <material name="object_color">
+        <color rgba="0.55 0.65 0.75 1" />
+      </material>
+    </visual>
+    <collision name="repaired_table_0">
+      <geometry>
+        <mesh filename="meshes/mesh_a1a77fbf2269b238b8f277b2226e08f32396c4b54080246f0fba8a86f254549a.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <collision name="repaired_table_1">
+      <geometry>
+        <mesh filename="meshes/mesh_ccc0c88d19fef91abc3fa54e8ae958661630a0312ec547acf3f937f39be0facd.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <collision name="repaired_table_2">
+      <geometry>
+        <mesh filename="meshes/mesh_3b41b23b55fea45600801cb781c6b546b5c28e354f8376d84dc2a3785961a6e0.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <collision name="repaired_table_3">
+      <geometry>
+        <mesh filename="meshes/mesh_393dc6b5a1cd66f239c194170e807e06c6ded9a2d2d1629c8e15c08a5df73da5.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <collision name="repaired_table_4">
+      <geometry>
+        <mesh filename="meshes/mesh_ca479fe4da8c1eba25e8b234140a76d4a612ca83fe36afce92217e7bf62fd939.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <collision name="repaired_table_5">
+      <geometry>
+        <mesh filename="meshes/mesh_96bd587cded97f691196ecb980cce739680e574a0418063ebf7d4393fc944b86.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <collision name="repaired_table_6">
+      <geometry>
+        <mesh filename="meshes/mesh_6f0fba3e39b7cfe0a8f0b2427259dd4fba43432f0e4db0d43d65f5234afbca47.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <collision name="repaired_table_7">
+      <geometry>
+        <mesh filename="meshes/mesh_3dc3bd11f90e703477c5cf5582b760adafc24564951ae3c37259fab6cb8ebe03.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+    <collision name="repaired_table_8">
+      <geometry>
+        <mesh filename="meshes/mesh_aec7fd93f60769158a810d84256629558a301a099ac0e1fc653b6c566d03a208.obj" scale="1 1 1" />
+      </geometry>
+    </collision>
+  </link>
+</robot>
