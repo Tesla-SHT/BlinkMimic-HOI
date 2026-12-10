@@ -1,4 +1,4 @@
-"""Train, export and replay the BlinkMimic-HOI sequence catalog."""
+"""Train, export and replay the BlinkMimic2-HOI sequence catalog."""
 import argparse
 from datetime import datetime
 import json

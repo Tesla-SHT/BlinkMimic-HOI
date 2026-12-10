@@ -2,7 +2,7 @@
 
 ## Software
 
-Haotian Shen licenses BlinkMimic-HOI under the MIT License. Portions of the CLI, motion processing and deployment code derived from DexWeave retain the MIT notice `Copyright (c) 2026 DexWeave Authors`. [MIT license text](LICENSE)
+Haotian Shen licenses BlinkMimic2-HOI under the MIT License. Portions of the CLI, motion processing and deployment code derived from DexWeave retain the MIT notice `Copyright (c) 2026 DexWeave Authors`. [MIT license text](LICENSE)
 
 The training backend in `backends/blinkmimic/` adapts Jiayu Li’s MIT-licensed *BlinkMimic 2* at revision `c6a3f27a78e8e068a597aa44548e9a5c5d44a16d`. It includes contributions from BlinkMimic (Fuyi Chen), InstantTrack (Huy-Quang Dao) and supermimic_vibed (Chong Zhang, ETH Zurich). [BlinkMimic 2 source](https://github.com/jyl681/blinkmimic2/tree/c6a3f27a78e8e068a597aa44548e9a5c5d44a16d) · [BlinkMimic 2 license](backends/blinkmimic/LICENSE) · [Upstream MIT notices](backends/blinkmimic/THIRD_PARTY_NOTICES.md)
 

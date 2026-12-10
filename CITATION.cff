@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite BlinkMimic-HOI when using this software, BlinkMimic 2 for the training backend, and DexWeave and the source datasets for the motions you use."
-title: BlinkMimic-HOI
+message: "Please cite BlinkMimic2-HOI when using this software, BlinkMimic 2 for the training backend, and DexWeave and the source datasets for the motions you use."
+title: BlinkMimic2-HOI
 type: software
 authors:
   - family-names: Shen
     given-names: Haotian
     website: https://github.com/Tesla-SHT
     email: 2036230339@qq.com
-repository-code: https://github.com/Tesla-SHT/BlinkMimic-HOI
+repository-code: https://github.com/Tesla-SHT/BlinkMimic2-HOI
 license: MIT
 references:
   - type: software

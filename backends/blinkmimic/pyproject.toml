@@ -5,7 +5,7 @@ build-backend = "uv_build"
 [project]
 name = "blinkmimic2"
 version = "1.0.0"
-description = "BlinkMimic-HOI tracking and object-aware MuJoCo-Warp training backend"
+description = "BlinkMimic2-HOI tracking and object-aware MuJoCo-Warp training backend"
 license = "MIT"
 license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 readme = "README.md"

@@ -16,7 +16,7 @@ wheels = [
 ]
 
 [[package]]
-name = "blinkmimic-hoi"
+name = "blinkmimic2-hoi"
 version = "1.0.0"
 source = { virtual = "." }
 dependencies = [
